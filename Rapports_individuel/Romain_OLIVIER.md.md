@@ -1,11 +1,12 @@
 # Romain OLIVIER
 
 ## Sprint 0 -- Semaine 0
-
-Durant cette semaine nous avons majoriterement défini l'orientation que nous voulions pour notre projet autant dans un aspect logique et technique.
+**09/11/2020 [4h]** Durant cette semaine nous avons majoriterement défini l'orientation que nous voulions pour notre projet autant dans un aspect logique que technique. Avec les conseils de M.Provot qui sera notre réferant au long de ce projet nous avons discuter de choix techniques et de mise en place. Nous avons donc défini un SCRUM Light que nous mettons en place durant ce premier sprint
 
 ### Tâches effectué:
 
 - Création du Gitlab
 - Définition des besoins et orientation
-
+- Création des premières ébauches de sketchs
+- Mise en place du SCRUM Light
+- Prise en main des outils
