@@ -8,17 +8,9 @@
 
 ## Infos Sprints
 
-### En cours
-
-[Sprint En Cours](BackLogs/Sprint0.md)
-
-### Fini
-
-Aucun
-
-### À Venir
-
-Non Planifié
+| En cours                               | A venir      | Finir |
+| -------------------------------------- | ------------ | ----- |
+| [Sprint En Cours](BackLogs/Sprint0.md) | Non Planifié | Aucun |
 
 --------------
 
