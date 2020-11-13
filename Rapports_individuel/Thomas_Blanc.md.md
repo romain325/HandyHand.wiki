@@ -12,6 +12,7 @@ Elaboration de quelques sketchs, pour avoir un premier aperçu de l'application.
 
 
 - **13/11/2020 || (1h)** 
+
 Commencement de la lecture de ScrumTranchees
 
 ---
