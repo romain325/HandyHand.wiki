@@ -9,6 +9,7 @@ Durant cette séance nous avons majoritairement défini l'orientation que nous v
 - **10/11/2020 || (1h)**
 
 Elaboration de quelques sketchs, pour avoir un premier aperçu de l'application.
+
 ---
 - **13/11/2020 || (1h)** 
 Commencement de la lecture de ScrumTranchees
