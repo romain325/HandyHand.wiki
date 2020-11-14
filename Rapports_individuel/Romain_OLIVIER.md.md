@@ -2,6 +2,8 @@
 
 ## Description
 
+Étudiant en 2nd année de DUT Informatique passionné par la programmation.
+
 --------------
 
 ## Sprint 0 -- Semaine 0

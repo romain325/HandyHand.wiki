@@ -72,4 +72,35 @@ Les outils de conceptions de l'équipe seront:
 - **Matériel:** Ordinateurs personnels (Windows/Linux), LeapMotions
 - **Langage:** Java, JavaFx, Spring(API), MarkDown
 
+-------------------
 
+## Cahier des charges fonctionnel
+
+### Fonctionnalités attendues
+
+Lors de ce projet, nous allons fournir différentes fonctionnalités:
+
+```mermaid
+graph TD
+   app(Handy Hand) --> noy[Noyau]
+   app --> grp[Interaction]
+   app --> bdd[(Base de Données)]
+   bdd --> mouv[Mouvements]
+   bdd -.-> Scripts
+   bdd --> inf[Infos Utilisateur]
+   noy --> api[Rest API]
+   grp --> gr[Interface Graphique]
+   grp --> cli[Command Line Interface]
+```
+
+| Niveaux        | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| -------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Niveau initial | **HandyHand**: Application reconnaissant des mouvements de mains et executant des scripts à partir de ceux-là                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| Niveau 1       | <table><tbody><tr><th>**Noyau:**</th><td> Responsable de toutes les interactions métiers avec le LeapMotion</td></tr><tr><th>Interaction:</th><td>Responsable de l'Interaction Homme-Machine</td></tr><tr><th>Base de Données</th><td>Responsable du stockage des données</td></tr></tbody></table>                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| Niveau final   | <table><tr><th>Rest API</th><td>Permet la transistion de données entre toutes les interfaces et le noyau sans réécriture unique</td></tr><tr><th>Interface Graphique</th><td>Interface ergonomique permettant la configuration des interactions avec le LeapMotion</td></tr><tr><th>CLI</th><td>Interface simplifiée permettant la configuration sur des outils sans GUI</td></tr><tr><th>Mouvements</th><td>Collection de données représentants les mouvements compris par le noyau</td></tr><tr><th>Scripts</th><td>Collection de scripts reliables à des interactions avec le LeapMotion</td></tr><tr><th>Infos Utilisateurs</th><td>Collection d'informations données par l'utilisateur pour les interactions (Clé API, ...)</td></tr></table> |
+
+### Contraintes sur la réalisation projet
+
+### Contraintes sur l'utilisation du produit
+
+### Critères d'appréciation de la qualité du produit
