@@ -16,8 +16,8 @@
 
 ## Membres
 
-- **Maître d'oeuvre:** Laurent Provot
-- **Équipe:**
+- **Maître d'ouvrage:** Laurent Provot
+- **Maîtrise d'oeuvre:**
   - [Emrick Pesce](Rapports_individuel/Emrick_PESCE.md),
   - [Thomas Blanc](Rapports_individuel/Thomas_Blanc.md),
   - [Yoann Periquoi](Rapports_individuel/Yoann_PERIQUOI.md),
