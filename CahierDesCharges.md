@@ -72,6 +72,7 @@ Les outils de conceptions de l'équipe seront:
 - **Éditeur:** IntelliJ IDEA, VSCode, Sublime Text //TODO Add sql
 - **Matériel:** Ordinateurs personnels (Windows/Linux), LeapMotion
 - **Langage:** Java, JavaFx, Spring(API), MarkDown
+- **Design:** Adobe XD, Balsamiq, Photoshop
 
 -------------------
 
