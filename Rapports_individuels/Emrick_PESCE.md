@@ -15,3 +15,5 @@ D'après la répartition des tâches, je vais principalement travaillé sur le n
 14/11/2020 (1h) : Compréhension de la méthode agile Scrum, par lecture des points clés d'un document d'explication
 
 14/11/2020 (4h) : Nous nous sommes tous réunis afin de faire les Backlogs des sprints 0 et 1, le cahier des charges et la répartition des tâches. Par exemple, je vais principalement travailler sur le noyau du projet.
+
+## Sprint 1 :
