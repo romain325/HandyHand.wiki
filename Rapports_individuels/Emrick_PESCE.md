@@ -1,5 +1,17 @@
 # Emrick PESCE
 
+## Description
+
+Étudiant en seconde année d'IUT Informatique, je suis passionné par le numérique
+
+Lorsque j'ai eu connaissance du projet, j'ai de suite accroché à l'idée. En effet, celle-ci est innovante, surtout dans notre contexte de crise sanitaire. De plus, celui-ci va me permettre de découvrir le LeapMotion, qui à l'air très intéressant. 
+
+D'après la répartition des tâches, je vais principalement travaillé sur le noyau. De plus, n'ayant jamais conçu d'API, je vais probablement me porter volontaire pour aider à sa réalisation.
+
 ## Sprint 0 :
 
 09/11/2020 (4h) : Durant cette semaine nous avons majoritairement défini l'orientation que nous voulions pour notre projet autant dans un aspect logique et technique. On a créé et configuré le répertorie Gitlab sur nos machines.
+
+14/11/2020 (1h) : Compréhension de la méthode agile Scrum, par lecture des points clés d'un document d'explication
+
+14/11/2020 (4h) : Nous nous sommes tous réunis afin de faire les Backlogs des sprints 0 et 1, le cahier des charges et la répartition des tâches. Par exemple, je vais principalement travailler sur le noyau du projet.
