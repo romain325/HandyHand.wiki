@@ -39,6 +39,7 @@ Tous les membres de l'équipe sont cependant hiérarchiquement équivalent. C'es
 > \* Pour le bien de la réalisation du projet scolaire, cette situation est factice.
 > La description de chacun des membres est disponible dans leur page personnelle.  
 
+
 ### Nature de la prestation demandée
 
 Ce projet réside en la réalisation d'un logiciel permettant l'utilisation plus poussée du contrôleur LeapMotion.  
@@ -84,7 +85,7 @@ Lors de ce projet, nous allons fournir différentes fonctionnalités:
 graph TD
    app(Handy Hand) --> noy[Noyau]
    app --> grp[Interaction]
-   app --> bdd[(Base de Données)]
+   app --> bdd[Base de Données]
    bdd --> mouv[Mouvements]
    bdd -.-> Scripts
    bdd --> inf[Infos Utilisateur]
@@ -100,6 +101,8 @@ graph TD
 | Niveau final   | <table><tr><th>Rest API</th><td>Permet la transistion de données entre toutes les interfaces et le noyau sans réécriture unique</td></tr><tr><th>Interface Graphique</th><td>Interface ergonomique permettant la configuration des interactions avec le LeapMotion</td></tr><tr><th>CLI</th><td>Interface simplifiée permettant la configuration sur des outils sans GUI</td></tr><tr><th>Mouvements</th><td>Collection de données représentants les mouvements compris par le noyau</td></tr><tr><th>Scripts</th><td>Collection de scripts reliables à des interactions avec le LeapMotion</td></tr><tr><th>Infos Utilisateurs</th><td>Collection d'informations données par l'utilisateur pour les interactions (Clé API, ...)</td></tr></table> |
 
 ### Contraintes sur la réalisation projet
+
+
 
 ### Contraintes sur l'utilisation du produit
 
