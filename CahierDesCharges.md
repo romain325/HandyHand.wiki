@@ -70,7 +70,7 @@ Les outils de conceptions de l'équipe seront:
 - **Communication:** Discord / BBB / Teams
 - **Version Control:** Git/GitLab/GitKraken/CircleCI
 - **Éditeur:** IntelliJ IDEA, VSCode, Sublime Text //TODO Add sql
-- **Matériel:** Ordinateurs personnels (Windows/Linux), LeapMotions
+- **Matériel:** Ordinateurs personnels (Windows/Linux), LeapMotion
 - **Langage:** Java, JavaFx, Spring(API), MarkDown
 
 -------------------
@@ -102,8 +102,21 @@ graph TD
 
 ### Contraintes sur la réalisation projet
 
+Lors de la réalisation de ce projet, nous faisons face à différentes sortes de contraintes.  
 
+Nous pouvons ainsi relever les difficultés du travail en  distanciel durant l'intégralité de la première période.  
+Entre autre, on note l'utilisation de nos ordinateurs personnels comme outils principaux. La récupération des LeapMotion en situation de confinement. Les connexions internets instables et limitées de nos résidences. L'impossibilité de contact humain entre les collaborateurs mais aussi avec le maître d'ouvrage qui complexifie la communication et ralentit le processus de développement.  
+
+Nous faisons aussi face à des contraintes de temps, le projet ayant des dates butoirs à respecter. Nous devons aussi prendre en compte le temps de réalisation de projets scolaires parallèles et des cours universitaires.  
 
 ### Contraintes sur l'utilisation du produit
 
+L'utilisation du produit requiert l'obtention d'un Leap Motion ainsi qu'un ordinateur quelconque (Windows/Linux/Raspberry) avec Java installé.  
+Avoir au minimum une main fonctionnelle avec 5 doigts.  
+
+//TODO test dans le noir
+
 ### Critères d'appréciation de la qualité du produit
+
+L'appréciation du produit se fera à travers différents vecteurs.  
+Notamment les retours utilisateurs, l'ergonomie, la précision de détection, la rapidité d'execution.  
