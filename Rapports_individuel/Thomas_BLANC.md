@@ -27,5 +27,8 @@ Marque page(Pourquoi nous utilisons des fiches p40)
 - **14/11/2020 || (h)** 
 
 Elaboration du cahier des charges en réunion avec l'équipe.
+Elaboration des BackLogs.
 
 ---
+
+-[]
