@@ -1,7 +1,9 @@
 # Description
 
 -Infos sur vous
+
 -Pourquoi avez vous rejoint le projet
+
 -Qu'allez vous apporter au projet
 
 # Suivi de projet
