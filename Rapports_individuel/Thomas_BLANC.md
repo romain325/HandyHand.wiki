@@ -30,5 +30,3 @@ Elaboration du cahier des charges en réunion avec l'équipe.
 Elaboration des BackLogs.
 
 ---
-
--[ ]
