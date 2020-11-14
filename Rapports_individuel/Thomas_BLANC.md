@@ -24,4 +24,8 @@ Elaboration de quelques sketchs, pour avoir un premier aperçu de l'application.
 Commencement de la lecture de ScrumTranchees.
 Marque page(Pourquoi nous utilisons des fiches p40)
 
+- **14/11/2020 || (1h)** 
+
+Elaboration du cahier des charges en réunion avec l'équipe.
+
 ---
