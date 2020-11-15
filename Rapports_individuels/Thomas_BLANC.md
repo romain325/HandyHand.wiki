@@ -24,9 +24,12 @@ Elaboration de quelques sketchs, pour avoir un premier aperçu de l'application.
 Commencement de la lecture de ScrumTranchees.
 Marque page(Pourquoi nous utilisons des fiches p40)
 
-- **14/11/2020 || (h)** 
+- **14/11/2020 || (4h)** 
 
-Elaboration du cahier des charges en réunion avec l'équipe.
-Elaboration des BackLogs.
+Réunion avec les autres membres, vote du chef d'équipe, définition du cahier des charges, écriture des futures backlogs du sprint1.
+
+- **14/11/2020 || (2h)** 
+
+Prise en main de Figma, et élaboration de la page d'accueil. Lecture de la suite de ScrumTranchees.
 
 ---
