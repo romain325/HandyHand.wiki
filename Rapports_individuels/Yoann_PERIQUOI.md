@@ -1,5 +1,17 @@
 # Yoann PERIQUOI
 
+## Description
+
+Je suis un Etudiant en 2ème année de DUT Informatique de Clermont-Ferrand et je participe à ce projet dans le cadre de la réalisation du projet final de mon cursus.
+
+J'ai décidé de me joindre à ce projet dans l'optique de développé mes connaissances à propos du développement d'une API Rest mais aussi pour découvrir les possibilités de programmation du travail avec les Leap Motion.
+ 
+Lors de ce projet on m'a confié la responsabilité de travailler en priorité sur le noyau de l'application. Je compte aussi apporter mon aide sur tout les plan de la réalisation du projet et plus particulièrement sur les documents.
+
+--------------
+
+## Sprint 0 -- Semaine 0
+
 Lundi 09/11 **(4h)** : Cette séance fut la première grande discussion sur le démarrage et l'orientation du projet. Nous avons tout d'abord discuté entre nous des différentes directions vers lesquels nous pensions nous orienter. Par la suite nous avons eu une discussion avec M.Provot qui sera notre maintainer durant le projet. Nous avons alors confirmé nos directions.
 Nous avons ensuite créé et configuré le Gitlab sur nos machines suivant les recommandation de M.Provot.
 
