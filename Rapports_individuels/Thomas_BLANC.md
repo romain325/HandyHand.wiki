@@ -1,10 +1,10 @@
 # Description
 
--Infos sur vous
+Je suis un Etudiant en 2ème année de DUT Informatique de Clermont-Ferrand et je participe à ce projet dans le cadre de la réalisation du projet final de mon cursus.
 
--Pourquoi avez vous rejoint le projet
+J'ai décidé de me joindre à ce projet car le sujet du projet ma beaucoup plus lorsque Romain OLIVIER et Augustin LABORIE me l'ont proposé, l'idée de faire une interface graphique sur le projet m'intéresse énormément car je souhaiterai m'orienté après mon DUT sur de la réalisation d'application ou de site Web. 
 
--Qu'allez vous apporter au projet
+Lors de ce projet on m'a confié la responsabilité de travailler en priorité sur l'interface graphique de l'application. Cependant je regarderai constamment l'avancement de mes collègues pour être au courant de chaque avancée.
 
 # Suivi de projet
 ## *******Semaine 1*******
