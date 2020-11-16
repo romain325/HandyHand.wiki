@@ -15,5 +15,5 @@
 *08.1* | *Doc LeapMotion* | M | 2h | API LeapMotion | None
 *08.2* | *Doc Electron* | M | 2h | API Electron | None
 *08.3* | *Doc API Spring Boot* | M | 2h | API Spring Boot | None
-**9** | **FRONTEND** | XL | ~h | [BacklogsFront](BacklogFront.md) | voir détails
-**10** | **BACKEND** | XL | ~h | [BacklogsBack](BacklogBack.md) | voir détails
+**9** | **FRONTEND** | XL | ~h | [BacklogsFront](BacklogFront) | voir détails
+**10** | **BACKEND** | XL | ~h | [BacklogsBack](BacklogBack) | voir détails
