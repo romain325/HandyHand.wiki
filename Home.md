@@ -2,7 +2,7 @@
 
 ## Infos
 
-- [Cahier des Charges](CahierDesCharges.md)
+- [Cahier des Charges](CahierDesCharges)
 
 --------------
 
@@ -18,8 +18,8 @@
 
 - **Maître d'ouvrage:** Laurent Provot
 - **Maîtrise d'oeuvre:**
-  - [Emrick Pesce](Rapports_individuel/Emrick_PESCE.md),
-  - [Thomas Blanc](Rapports_individuel/Thomas_Blanc.md),
-  - [Yoann Periquoi](Rapports_individuel/Yoann_PERIQUOI.md),
-  - [Augustin Laborie](Rapports_individuel/Augustin_LABORIE.md),
-  - [Romain Olivier](Rapports_individuel/Romain_OLIVIER.md)
+  - [Emrick Pesce](Rapports_individuel/Emrick_PESCE),
+  - [Thomas Blanc](Rapports_individuel/Thomas_Blanc),
+  - [Yoann Periquoi](Rapports_individuel/Yoann_PERIQUOI),
+  - [Augustin Laborie](Rapports_individuel/Augustin_LABORIE),
+  - [Romain Olivier](Rapports_individuel/Romain_OLIVIER)
