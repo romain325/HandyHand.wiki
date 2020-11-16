@@ -1,4 +1,4 @@
-# Sprint 1 BackLogs
+# BackLogs
 
 | Id| Nom | Importance | Estimation | Description| Notes|
 | --- | ----- | ---------- | --- | --- | ------ |
