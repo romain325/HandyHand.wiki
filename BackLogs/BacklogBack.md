@@ -2,7 +2,7 @@
 
 | Id       | Nom                                  | Importance | Estimation | Description                              | Notes                                                |
 | -------- | ------------------------------------ | ---------- | ---------- | ---------------------------------------- | ---------------------------------------------------- |
-| **10.1** | **Package LeapMotion**               | XL         | 0          | Requière 10.1.*                           | None                                                 |
+| **10.1** | **Package LeapMotion**               | XL         | 0h          | Requière 10.1.*                           | None                                                 |
 | 10.1.1   | Gestion Connexion                    | XL         | >2h        | Faire interagir l'API avec le code       | Voir Docs                                           |
 | 10.1.2   | Gestion Daemon                       | XL         | >2h        | Créer un daemon type Hello World         | Voir docs java                                       |
 | 10.1.3   | Interaction API                      | L          | >4h        | Interfaçage et affichage                 | Voir DOCS                                            |
@@ -12,7 +12,7 @@
 | 10.1.7   | Reconnaissance suites mouvements       | L          | 12h        | Reconnaître des suites 
  de mouvements             | Voir comment implémenter                              |
 | 10.1.8   | Reconnaissance Complexe              | L          | >12h       | Reconnaître des signes complexes             | None                                                 |
-| **10.2** | **Package Gestion Scripts**          | M          | 0          | Requière 10.2.*                           | None                                                 |
+| **10.2** | **Package Gestion Scripts**          | M          | 0h          | Requière 10.2.*                           | None                                                 |
 | 10.2.1   | Gestion lancement Script             | M          | 4h         | Implémenter plusieurs langages           | voir comment lancer des scripts type .rb .py .sh     |
 | 10.2.2   | CRUD local                           | M          | 6h         | CRUD                                     | None                                                 |
 | **10.3** | **Package Base De Données**          | S          | 0          | Requière 1.3.*                            | None                                                 |
@@ -23,7 +23,7 @@
 | 10.4     | **API Rest**                         | S          | 0h         | Requière 10.4.*                           | None                                                 |
 | 10.4.1   | Exploration docs                     | S          | 4h         | Comprendre principe + utilisation        | Voir Spring                                          |
 | 10.4.2   | A définir                                | XXL        | 1h         | A définir                                    | None                                                 |
-| 10.5     | **Préparation Démo**                 | L          | 0          | Requière                                  | None                                                 |
+| 10.5     | **Préparation Démo**                 | L          | 0h          | Requière                                  | None                                                 |
 | 10.5.1   | *Démo Sprint 1*                      | L          | 6h         | Requière 1.5.1.*                          | None                                                 |
 | 10.5.1.1 | Visuel OpenCV for LeapVisual         | L          | 3h         | Java + OpenCV out                          | None                                                 |
 | 10.5.1.2 | Affichage informations LeapMotion            | L          | 2h         | Affichage informations utiles reçues du LeapMotion              | Voir HelloWorld et démo LeapMotion                         |
