@@ -23,6 +23,8 @@ Dimanche 15/11 **(2h)** : Finition de lecture de ScrumTranchees.
 
 Lundi 16/11 **(4h)** : Réunion avec les autres membres, réécriture des backlogs, définition du diagramme d'utilisation et début du diagramme de classes.
 
+Lundi 16/11 **(1h)** : Fin d'écriture des backlogs pour le BackEnd
+
 ### Tâches effectuées
 
 * Création du Gitlab
