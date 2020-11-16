@@ -18,8 +18,8 @@
 
 - **Maître d'ouvrage:** Laurent Provot
 - **Maîtrise d'oeuvre:**
-  - [Emrick Pesce](Rapports_individuel/Emrick_PESCE),
-  - [Thomas Blanc](Rapports_individuel/Thomas_Blanc),
-  - [Yoann Periquoi](Rapports_individuel/Yoann_PERIQUOI),
-  - [Augustin Laborie](Rapports_individuel/Augustin_LABORIE),
-  - [Romain Olivier](Rapports_individuel/Romain_OLIVIER)
+  - [Emrick Pesce](Rapports_individuels/Emrick_PESCE),
+  - [Thomas Blanc](Rapports_individuels/Thomas_Blanc),
+  - [Yoann Periquoi](Rapports_individuels/Yoann_PERIQUOI),
+  - [Augustin Laborie](Rapports_individuels/Augustin_LABORIE),
+  - [Romain Olivier](Rapports_individuels/Romain_OLIVIER)
