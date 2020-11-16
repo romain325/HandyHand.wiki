@@ -21,6 +21,8 @@ Samedi 14/11 **(4h)** : Réunion avec les autres membres, vote du chef d'équipe
 
 Dimanche 15/11 **(2h)** : Finition de lecture de ScrumTranchees.
 
+Lundi 16/11 **(4h)** : Réunion avec les autres membres, réécriture des backlogs, définition du diagramme d'utilisation et début du diagramme de classes.
+
 ### Tâches effectuées
 
 * Création du Gitlab
