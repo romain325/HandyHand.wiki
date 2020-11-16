@@ -20,13 +20,13 @@
 ### Présentation des acteurs
 
 - *Maître d'ouvrage:* Laurent Provot
-- *Chef de Projet:* [Romain Olivier](Rapports_individuel/Romain_OLIVIER.md)
+- *Chef de Projet:* [Romain Olivier](Rapports_individuel/Romain_OLIVIER)
 - *Maîtrise d'oeuvre:*
-  - [Emrick Pesce](Rapports_individuel/Emrick_PESCE.md),
-  - [Thomas Blanc](Rapports_individuel/Thomas_Blanc.md),
-  - [Yoann Periquoi](Rapports_individuel/Yoann_PERIQUOI.md),
-  - [Augustin Laborie](Rapports_individuel/Augustin_LABORIE.md),
-  - [Romain Olivier](Rapports_individuel/Romain_OLIVIER.md)
+  - [Emrick Pesce](Rapports_individuel/Emrick_PESCE),
+  - [Thomas Blanc](Rapports_individuel/Thomas_Blanc),
+  - [Yoann Periquoi](Rapports_individuel/Yoann_PERIQUOI),
+  - [Augustin Laborie](Rapports_individuel/Augustin_LABORIE),
+  - [Romain Olivier](Rapports_individuel/Romain_OLIVIER)
 
 Suite à l'appel d'offre de **M. Laurent Provot**\*, les deux collaborateurs **Romain Olivier** et **Augustin Laborie** ont décidé de proposer une offre accepté par l'initiateur.  
 Pour la bonne réalisation du projet, l'équipe a du s'agrandir et rallier **Emrick Pesce**, **Thomas Blanc** ainsi que **Yoann Periquoi**.  
