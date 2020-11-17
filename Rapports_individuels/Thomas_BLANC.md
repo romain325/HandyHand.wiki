@@ -28,8 +28,21 @@ Marque page(Pourquoi nous utilisons des fiches p40)
 
 Réunion avec les autres membres, vote du chef d'équipe, définition du cahier des charges, écriture des futures backlogs du sprint1.
 
-- **14/11/2020 || (2h)** 
+- **15/11/2020 || (2h)** 
 
 Prise en main de Figma, et élaboration de la page d'accueil. Lecture de la suite de ScrumTranchees.
+
+---
+
+
+## *******Semaine 2*******
+
+- **16/11/2020 || (4h)** 
+
+Réunion avec les autres membres, réécriture des backlogs, commencement des wireframe.
+
+- **16/11/2020 || (1h30)**
+
+Travail sur les wireframe et fin de lecture de ScrumTranchees.
 
 ---
