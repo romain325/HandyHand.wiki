@@ -23,7 +23,9 @@ Dimanche 15/11 **(2h)** : Finition de lecture de ScrumTranchees.
 
 Lundi 16/11 **(4h)** : Réunion avec les autres membres, réécriture des backlogs, définition du diagramme d'utilisation et début du diagramme de classes.
 
-Lundi 16/11 **(1h)** : Fin d'écriture des backlogs pour le BackEnd
+Lundi 16/11 **(1h)** : Fin d'écriture des backlogs pour le BackEnd.
+
+Mercredi 18/11 **(2h)** : Modification du cahier des charges selon les consignes de Mme.Goi et petite avancée du diagramme de classe.
 
 ### Tâches effectuées
 
