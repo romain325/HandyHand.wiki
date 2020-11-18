@@ -104,7 +104,7 @@ graph TD
    app --> bdd[3. Base de Données]
    app --> doc[4. Documentation]
    bdd --> mouv[3.1 Mouvements]
-   bdd -.-> 3.2 Scripts
+   bdd -.-> scr[3.2 Scripts]
    bdd --> inf[3.3 Infos Utilisateur]
    noy --> api[1.1 Rest API]
    grp --> gr[2.1 Interface Graphique]
