@@ -109,7 +109,7 @@ graph TD
    noy --> api[1.1 Rest API]
    grp --> gr[2.1 Interface Graphique]
    grp --> cli[2.2 Interface en ligne de commande]
-   doc --> 4.1 Diagrammes de conception
+   doc --> conc[4.1 Diagrammes de conception]
 ```
 
 | Niveaux        | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
