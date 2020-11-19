@@ -21,3 +21,5 @@ D'après la répartition des tâches, je vais principalement travaillé sur le n
 16/11/2020 (4h) : Nous nous sommes séparés en groupe (BackEnd / FrontEnd). Étant dans le BackEnd, nous avons fait le diagramme de cas d'utilisation, et commencé le diagramme de classe. Puis nous avons défini le Sprint 1 avec M. Provot. Enfin nous nous sommes de nouveau séparés en 2, pour faire les BackLogs globales (bien que pas complets).
 
 16/11/2020 (1h) : Seconde réunion de la journée pour peaufiner les BackLogs (bien qu'avec le temps il faudra sûrement en rajouter/modifier).
+
+19/11/2020 (15m) : Correction de fautes sur le cahier des charges.
