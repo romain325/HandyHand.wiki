@@ -4,9 +4,13 @@
 
 Jean-Michel adore son travail mais il a besoin d’aide pour réaliser les tâches répétitives de son travail.
 **Age** : 38 ans
+
 **Profession** : Secrétaire
+
 **Situation** : Marié et 2 enfants
+
 **Profil Technique** : Se tient au courant des nouvelles technologies, maîtrise les bases de l’informatique.
+
 **Logiciels préférés** : Word, Excel, Photoshop, …
 
 ![Personnas1](../img/persona111.png)
