@@ -13,3 +13,12 @@ Lors de cette réunion nous avons discuté des choix techniques ainsi que de la 
 
 - **14/11/2020 [4h]** Réunion avec les autres membres de l'équipe de projet, définition du cahier des charges, écriture des futures backlogs, répartition des taches et discussion préliminaire sur le design de la future interface graphique.
 
+## Sprint 1 -- Semaine 1
+
+- **16/11/2020 || [4h]** Réunion avec les autres membres, réécriture des backlogs, début de création des wireframe et prise en main du logiciel Figma.
+
+- **16/11/2020 || [1h]** Travail sur les wireframe.
+
+- **22/11/2020 || [2h]** Travail sur les wireframe.
+
+
