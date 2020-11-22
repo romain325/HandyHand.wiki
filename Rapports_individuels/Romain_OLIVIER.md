@@ -13,13 +13,11 @@ Fort intérêt pour la programmation BackEnd, je m'orienterait vers le développ
 - **10/11/2020 [2h]** Lecture de ScrumTranchees et discussion avec l'équipe
 - **12/11/2020 [2h]** Fin de lecture de ScrumTranchees
 - **14/11/2020 [4h]** Réunion avec les autres membres, vote du chef d'équipe, définition du cahier des charges, écriture des futures backlogs
+
+## Sprint 1 -- Semaine 1
+
 - **16/11/2020 [5h]** Réunion avec les autres membres, réécriture des backlogs, définition du diagramme d'utilisation et début du diagramme de classes.
 - **18/11/2020 [1h]** Création du projet Java, initialisation du lien LeapMotion Java, écriture d'une documentation de mise en place de projet.
-
-### Tâches effectué  
-
-- Création du Gitlab
-- Définition des besoins et orientation
-- Mise en place du SCRUM Light
-- Prise en main des outils
-- Définition du cahier des charges
+- **19/11/2020 [1h]** Passage du projet sous gestionnaire Gradle et écriture des scripts d'executions.
+- **21/11/2020 [1h]** Lecture de documentation Framework Processing pour rendu visuel (Preparation Démo)
+- **22/11/2020 [4h]** Ajout de Processing, Rendu Visuel simple et calcul "classique", Refactorisation sous forme callback, réecriture de code en groupe avec l'équipe @BackEnd
