@@ -21,3 +21,7 @@ Fort intérêt pour la programmation BackEnd, je m'orienterait vers le développ
 - **19/11/2020 [1h]** Passage du projet sous gestionnaire Gradle et écriture des scripts d'executions.
 - **21/11/2020 [1h]** Lecture de documentation Framework Processing pour rendu visuel (Preparation Démo)
 - **22/11/2020 [4h]** Ajout de Processing, Rendu Visuel simple et calcul "classique", Refactorisation sous forme callback, réecriture de code en groupe avec l'équipe @BackEnd
+
+## Sprint 1 -- Semaine 2
+
+- **23/11/2020 [4h]** Point de vue d'avancement avec l'ensemble de l'équipe. Réflexion approfondi sur nos avancements et orientations actuelles. Réécriture du diagramme de cas d'utilisation et écriture du diagramme de classe.
