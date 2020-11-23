@@ -31,10 +31,6 @@ Mercredi 18/11 **(2h)** : Modification du cahier des charges selon les consignes
 
 Dimanche 22/11 **(6h)** : Exploration de la documentation du Leap Motion. Implémentation du démon et d'un script de détection de la disposition des mains trivial puis session de codage collaboratif avec Romain Olivier et Emrick Pesce pour finir d'implémenter la sortie d'image. Finition d'élaboration du démon et de son runnable consistant en un script exécuté en boucle.
 
-### Tâches effectuées
+## Sprint 1 -- Semaine 1
 
-* Création du Gitlab
-* Définition des besoins et orientation
-* Mise en place du SCRUM Light
-* Prise en main des outils
-* Définition du cahier des charges
+Lundi 23/11 **(4h)** : Réunion avec les autres membres et avec le responsable de projet, révision du diagramme de cas d'utilisation et début sur les diagramme de classe.
