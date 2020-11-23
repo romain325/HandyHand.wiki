@@ -27,6 +27,8 @@ Lundi 16/11 **(1h)** : Fin d'écriture des backlogs pour le BackEnd.
 
 Mercredi 18/11 **(2h)** : Modification du cahier des charges selon les consignes de Mme.Goi et petite avancée du diagramme de classe.
 
+Dimanche 22/11 **(6h)** : Exploration de la documentation du Leap Motion. Implémentation du démon et d'un script de détection de la disposition des mains trivial puis session de codage collaboratif avec Romain Olivier et Emrick Pesce pour finir d'implémenter la sortie d'image. Finition d'élaboration du démon et de son runnable consistant en un script exécuté en boucle.
+
 ### Tâches effectuées
 
 * Création du Gitlab
