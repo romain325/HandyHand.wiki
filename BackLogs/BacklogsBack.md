@@ -9,8 +9,7 @@
 | 10.1.4   | Reconnaissance simple                | L          | 2h         | Reconnaître chiffres entre 1 à 9                | None                                                 |
 | 10.1.5   | Lancement script                     | L          | 2h         | Lancer script avec reconnaissance simple           | Script lambda genre "Hello world" ou "Trial Version" |
 | 10.1.6   | Reconnaissance moyenne               | L          | 8h         | Reconnaître signes moyennement complexes | None                                                 |
-| 10.1.7   | Reconnaissance suites mouvements       | L          | 12h        | Reconnaître des suites 
- de mouvements             | Voir comment implémenter                              |
+| 10.1.7   | Reconnaissance suites mouvements       | L          | 12h        | Reconnaître des suites de mouvements             | Voir comment implémenter                              |
 | 10.1.8   | Reconnaissance Complexe              | L          | >12h       | Reconnaître des signes complexes             | None                                                 |
 | **10.2** | **Package Gestion Scripts**          | M          | 0h          | Requière 10.2.*                           | None                                                 |
 | 10.2.1   | Gestion lancement Script             | M          | 4h         | Implémenter plusieurs langages           | voir comment lancer des scripts type .rb .py .sh     |

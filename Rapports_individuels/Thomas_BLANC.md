@@ -45,4 +45,12 @@ Réunion avec les autres membres, réécriture des backlogs, commencement des wi
 
 Travail sur les wireframe et fin de lecture de ScrumTranchees.
 
+- **19/11/2020 || (1h30)**
+
+Réalisations de deux personnas représentant deux classes d'utilisateurs différents. Premier rendu du logo HandyHand.
+
+- **22/11/2020 || (3h)**
+
+Réalisations des sketchs des nouvelles fenêtres. Recherches de documentations et d'application crée avec le langage Electron qui sera le langage utilisé pour concevoir l'interface
+
 ---
