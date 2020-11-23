@@ -21,4 +21,5 @@ Lors de cette réunion nous avons discuté des choix techniques ainsi que de la 
 
 - **22/11/2020 || [2h]** Travail sur les wireframe.
 
+- **22/11/2020 || [2h]** Découverte de Electron.
 
