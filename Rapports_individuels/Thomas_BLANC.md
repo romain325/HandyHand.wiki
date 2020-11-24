@@ -51,6 +51,14 @@ Réalisations de deux personnas représentant deux classes d'utilisateurs diffé
 
 - **22/11/2020 || (3h)**
 
-Réalisations des sketchs des nouvelles fenêtres. Recherches de documentations et d'application crée avec le langage Electron qui sera le langage utilisé pour concevoir l'interface
+Réalisations des sketchs des nouvelles fenêtres. Recherches de documentations et d'application crée avec le langage Electron qui sera le langage utilisé pour concevoir l'interface.
+
+---
+
+## *******Semaine 3*******
+
+- **24/11/2020 || (4h)** 
+
+Réunion avec les autres membres et le tuteur de projet pour une réunion mis parcours du sprint 1. Wireframe et sketchs en cours de finalisations, Logo crée (à revoir).
 
 ---
