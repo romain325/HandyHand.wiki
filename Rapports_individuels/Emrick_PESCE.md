@@ -23,3 +23,13 @@ D'après la répartition des tâches, je vais principalement travaillé sur le n
 16/11/2020 (1h) : Seconde réunion de la journée pour peaufiner les BackLogs (bien qu'avec le temps il faudra sûrement en rajouter/modifier).
 
 19/11/2020 (15m) : Correction de fautes sur le cahier des charges.
+
+23/11/2020 (1h) : Réunion avec les membres : Report de tout le travail effectué lors de la semaine, définition des questions à poser au responsable
+
+23/11/2020 (1h) : Réunion avec les membres et le responsable : Compte-rendu du travail que l'équipe a fournit et remarques sur le travail effectué, tout en ayant posé certaines questions
+
+23/11/2020 (2h) : Avec Yoann et Romain : Ré-écriture du diagramme de cas d'utilisation et écriture du diagramme de Classe
+
+23/11/2020 (2h) : Début codage pour la compréhension de certains gestes : Compréhension des bases du code de LeapMotion, en essayant du code et lisant la documentation du LeapMotion en Java
+
+23/11/2020 (2h) : Suite codage pour la compréhension de certains gestes : J'ai testé différents codes afin d'arriver à mes fins. Cependant, je n'y suis pas arrivé. En demandant à Romain OLIVIER, on s'est rendu compte qu'une partie des fonctionnalités du LeapMotion que j'avais testé fonctionnait sur son ordinnateur, mais pas sur le miens. Ceci avec notamment la partie des gestes de l'utilisateur.
