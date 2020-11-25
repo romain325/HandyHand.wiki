@@ -25,3 +25,4 @@ Fort intérêt pour la programmation BackEnd, je m'orienterait vers le développ
 ## Sprint 1 -- Semaine 2
 
 - **23/11/2020 [4h]** Point de vue d'avancement avec l'ensemble de l'équipe. Réflexion approfondi sur nos avancements et orientations actuelles. Réécriture du diagramme de cas d'utilisation et écriture du diagramme de classe.
+- **25/11/2020 [4h]** Intégration de la réctification FishEye (sans Shaders donc lent), début d'intégration de la version avec shaders (not working yet as the P2D renderer seems to have bug in the current version), Rendu visuel du squelette et écriture avec un stylo
