@@ -3,9 +3,9 @@
 | Id| Nom | Importance | Estimation | Description| Notes|
 | --- | ----- | ---------- | --- | --- | ------ |
 | **9.1** | **Documentation** | M | 4h | Requière 9.1.1 / 9.1.2 / 9.1.3 | None |
-| *9.1.1* | *Personnas* | S | 2h | Création de deux personnas représentant différents usagers. | None |
-| *9.1.2* | *User Story* | S | 2h | Création des User Story | None |
-| *9.1.3* | *StoryBoard* | S | 2h | Réalisation de story Board représentant les User Story | None |
-| **9.2** | **Sketch** | M | 3h | Réalisation de Sketch, représentant les ébauches de l'interface graphique | None  
-| **9.3** | **Wireframe** | L | 8h | Réalisation des Wireframe représentants l'interface graphique final | None |
-| **9.4** | **Codage de l'interface** | XXL | ~h | Transcription des wireframe vers le code | Tâche à détailler en sous BackLogs |
+| *9.1.1* | *Personnas* | S | 2h | En tant que client je veux pouvoir voir quel profil correspondent à l'application afin de connaître le groupe cible et accordé ma vision avec la maîtrise d'œuvre  | None |
+| *9.1.2* | *User Story* | S | 2h | En tant que client je veux voir un exemple d'utilisation de mon application afin d'être en accord avec la maîtrise d'œuvre | None |
+| *9.1.3* | *StoryBoard* | S | 2h | En tant que maîtrise d'œuvre je vais mettre en œuvre les User Story dans des Story Board afin faciliter la communication du User Story  | None |
+| **9.2** | **Sketch** | M | 3h | En tant que client je veux avoir des brouillon de l'organisation de l'interface afin d'être sûr d'être en accord avec la maîtrise d'œuvre  | None  
+| **9.3** | **Wireframe** | L | 8h | En tant que client je veux voir un aperçu du résultat final de l'interface de l'application afin d'être en accord avec la maîtrise d'œuvre   | None |
+| **9.4** | **Codage de l'interface** | XXL | ~h | En tant que maîtrise d'œuvre je veux transcrire les différents brouillons en code afin de produire une interface propre | Tâche à détailler en sous BackLogs |
