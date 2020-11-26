@@ -45,7 +45,7 @@ Réunion avec les autres membres, réécriture des backlogs, commencement des wi
 
 Travail sur les wireframe et fin de lecture de ScrumTranchees.
 
-- **19/11/2020 || (1h30)**
+- **19/11/2020 || (2h)**
 
 Réalisations de deux personnas représentant deux classes d'utilisateurs différents. Premier rendu du logo HandyHand.
 
@@ -60,5 +60,9 @@ Réalisations des sketchs des nouvelles fenêtres. Recherches de documentations 
 - **24/11/2020 || (4h)** 
 
 Réunion avec les autres membres et le tuteur de projet pour une réunion mis parcours du sprint 1. Wireframe et sketchs en cours de finalisations, Logo crée (à revoir).
+
+- **24/11/2020 || (3h)** 
+
+Réunion avec les membres de l'équipe pour préparer la démo du vendredi 27/11 demandé par le tuteur du projet. Réalisations des Story Boards commenté et finis.
 
 ---
