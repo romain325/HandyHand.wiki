@@ -33,3 +33,5 @@ D'après la répartition des tâches, je vais principalement travaillé sur le n
 23/11/2020 (2h) : Début codage pour la compréhension de certains gestes : Compréhension des bases du code de LeapMotion, en essayant du code et lisant la documentation du LeapMotion en Java
 
 23/11/2020 (2h) : Suite codage pour la compréhension de certains gestes : J'ai testé différents codes afin d'arriver à mes fins. Cependant, je n'y suis pas arrivé. En demandant à Romain OLIVIER, on s'est rendu compte qu'une partie des fonctionnalités du LeapMotion que j'avais testé fonctionnait sur son ordinnateur, mais pas sur le miens. Ceci avec notamment la partie des gestes de l'utilisateur.
+
+26/11/2020 (4h) : Codage de fonctions pour connaître le pourcentage de serrage des doigts. Après m'être rendu compte que finalement les fonctionnalités sont disponibles sur mon ordinateur, j'ai créé des méthodes qui permettent d'avoir le pourcentage de serrage du bout des doigts, mais également du départ des doigts. Ceci vient avec des méthodes pour savoir si les doigts sont pliés ou tendus.
