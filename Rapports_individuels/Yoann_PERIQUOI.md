@@ -31,6 +31,10 @@ Mercredi 18/11 **(2h)** : Modification du cahier des charges selon les consignes
 
 Dimanche 22/11 **(6h)** : Exploration de la documentation du Leap Motion. Implémentation du démon et d'un script de détection de la disposition des mains trivial puis session de codage collaboratif avec Romain Olivier et Emrick Pesce pour finir d'implémenter la sortie d'image. Finition d'élaboration du démon et de son runnable consistant en un script exécuté en boucle.
 
-## Sprint 1 -- Semaine 1
+## Sprint 2 -- Semaine 2
 
 Lundi 23/11 **(4h)** : Réunion avec les autres membres et avec le responsable de projet, révision du diagramme de cas d'utilisation et début sur les diagramme de classe.
+
+Mercredi 25/11 **(3h)** : Réécriture des backlogs et remaniement de la reconnaissance des mains pour gérer les deux mains séparément
+
+Jeudi 26/11 **(3h)** : Refactorisation de la fonction de positionnement des mains pour l'incorporer dans l'affichage de la démo 1. Réunion collective et mise en place du diaporama de la démo.
