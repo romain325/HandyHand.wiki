@@ -9,3 +9,4 @@
 | **9.2** | **Sketch** | M | 3h | En tant que client je veux avoir des brouillon de l'organisation de l'interface afin d'être sûr d'être en accord avec la maîtrise d'œuvre  | None  
 | **9.3** | **Wireframe** | L | 8h | En tant que client je veux voir un aperçu du résultat final de l'interface de l'application afin d'être en accord avec la maîtrise d'œuvre   | None |
 | **9.4** | **Codage de l'interface** | XXL | ~h | En tant que maîtrise d'œuvre je veux transcrire les différents brouillons en code afin de produire une interface propre | Tâche à détailler en sous BackLogs |
+| **9.4.1** | **Réalisation du HTML/CSS** | XL | 20h | En tant que client je veux voir les pages de mon interface afin de valider l'ergonomie de l'application | None |
