@@ -21,7 +21,7 @@ Lors de cette réunion nous avons discuté des choix techniques ainsi que de la 
 
 - **22/11/2020 || [2h]** Ajout des interaction prototypées sur Figma entre les pages en vue de la démo du 27/11.
 
-- **22/11/2020 || [2h]** Découverte de Electron.
+- **22/11/2020 || [2h]** Découverte de Electron et du javascript en vue de mieux saisir les futures taches à réaliser.
 
 ## Sprint 1 -- Semaine 2
 - **24/11/2020 || [4h]** Réunion avec les autres membres et le tuteur de projet pour une réunion mis parcours du sprint 1. Wireframe et sketchs en cours de finalisations, Logo crée (à revoir).
