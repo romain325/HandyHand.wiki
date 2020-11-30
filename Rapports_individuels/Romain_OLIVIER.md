@@ -28,3 +28,7 @@ Fort intérêt pour la programmation BackEnd, je m'orienterait vers le développ
 - **25/11/2020 [4h]** Intégration de la réctification FishEye (sans Shaders donc lent), début d'intégration de la version avec shaders (not working yet as the P2D renderer seems to have bug in the current version), Rendu visuel du squelette et écriture avec un stylo
 - **26/11/2020 [4h]** Travail collaboratif avec Yohann afin de refactor du code et avancement des visualisations. Préparation de la présentation pour le Vendredi
 - **27/11/2020 [1h]** Présentation du la démo n°1
+
+## Sprint 2 -- Semaine 3
+
+- **30/11/2020 [4h]** Réunion et planification du prochain sprint, organisation des futurs issues. Mise en place de l'environnement pour l'équipe FrontEnd et pitch rapide sur les technologies (Electron, React, TypeSprict, ...) Définition du Diagramme BackEnd pour l'Event Emitter
