@@ -26,4 +26,4 @@ Lors de cette réunion nous avons discuté des choix techniques ainsi que de la 
 ## Sprint 1 -- Semaine 2
 - **24/11/2020 || (4h)** Réunion avec les autres membres et le tuteur de projet pour une réunion mis parcours du sprint 1. Wireframe et sketchs en cours de finalisations, Logo crée (à revoir).
 
-- **24/11/2020 || (3h)** Réunion avec les membres de l'équipe pour préparer la démo du vendredi 27/11 demandé par le tuteur du projet. Réalisations des Story Boards commenté et finis.
+- **24/11/2020 || (3h)** Réunion avec les membres de l'équipe pour préparer la démo du vendredi 27/11 demandé par le tuteur du projet. Finalisation de la maquette.
