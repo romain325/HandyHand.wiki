@@ -70,3 +70,12 @@ Présentation de la démo 1.
 
 
 ---
+
+## *******Semaine 4*******
+
+- **30/11/2020 || (4h)** 
+
+Réunion avec les membres de l'équipe. Choix des backlogs a réalisé pour le sprint suivant. Discussion avec le tuteur du projet des backlogs a réalisé.  Réécritures des backlogs. Mise en place de l'environnement pour le FrontEnd pour commencer a travaillé le code de l'interface.
+
+
+---
