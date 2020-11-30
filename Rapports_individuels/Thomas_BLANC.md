@@ -65,4 +65,8 @@ Réunion avec les autres membres et le tuteur de projet pour une réunion mis pa
 
 Réunion avec les membres de l'équipe pour préparer la démo du vendredi 27/11 demandé par le tuteur du projet. Réalisations des Story Boards commenté et finis.
 
+- **24/11/2020 || (1h)** 
+Présentation de la démo 1.
+
+
 ---
