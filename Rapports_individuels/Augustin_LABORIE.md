@@ -17,13 +17,15 @@ Lors de cette réunion nous avons discuté des choix techniques ainsi que de la 
 
 - **16/11/2020 || [4h]** Réunion avec les autres membres, réécriture des backlogs, début de création des wireframe et prise en main du logiciel Figma.
 
-- **16/11/2020 || [1h]** Travail sur les wireframe.
+- **16/11/2020 || [1h]** Ajout à la maquette de la page pour ajouter des scripts personnels pour l'utilisateur.
 
-- **22/11/2020 || [2h]** Travail sur les wireframe.
+- **22/11/2020 || [2h]** Ajout des interaction prototypées sur Figma entre les pages en vue de la démo du 27/11.
 
 - **22/11/2020 || [2h]** Découverte de Electron.
 
 ## Sprint 1 -- Semaine 2
-- **24/11/2020 || (4h)** Réunion avec les autres membres et le tuteur de projet pour une réunion mis parcours du sprint 1. Wireframe et sketchs en cours de finalisations, Logo crée (à revoir).
+- **24/11/2020 || [4h]** Réunion avec les autres membres et le tuteur de projet pour une réunion mis parcours du sprint 1. Wireframe et sketchs en cours de finalisations, Logo crée (à revoir).
 
-- **24/11/2020 || (3h)** Réunion avec les membres de l'équipe pour préparer la démo du vendredi 27/11 demandé par le tuteur du projet. Finalisation de la maquette.
+- **24/11/2020 || [3h]** Réunion avec les membres de l'équipe pour préparer la démo du vendredi 27/11 demandé par le tuteur du projet. Finalisation de la maquette.
+
+- **27/11/2020 || [1h30]** Démonstration de l'avancée du projet. 
