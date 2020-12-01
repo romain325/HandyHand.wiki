@@ -37,16 +37,16 @@ Le résultat fut l'élection de **Romain Olivier**.
 Tous les membres de l'équipe sont cependant hiérarchiquement équivalent. C'est pourquoi chacun d'eux font partie de la maîtrise d'oeuvre.  
 
 > \* Pour le bien de la réalisation du projet scolaire, cette situation est factice.
-> La description de chacun des membres est disponible dans leur page personnelle.  
+> La description de chacun des membres est disponible dans leurs pages personnelles.  
 
 
 ### Nature de la prestation demandée
 
 Ce projet réside en la réalisation d'un logiciel permettant d'utiliser l'appareil LeapMotion pour lancer des scripts à partir de gestes prédéfinis qui seront alors reconnus par l'appareil.  
 Le LeapMotion est un capteur permettant de virtualiser nos mains. Cela nous permet ainsi de lancer un traitement prédéfini lorsqu'un certain mouvement est reconnu.
-Ce projet n'est pas une innovation puisque de nombreux autres logiciels sont déjà en circulation sur la plateforme. Cependant nous ne partons pas d'une base déjà existante pour réaliser notre propre logiciel.  
+Ce projet n'est pas une innovation puisque de nombreux autres logiciels sont déjà en circulation sur la plateforme de téléchargement d'application du LeapMotion (LeapMotion SDK). Cependant nous ne partons pas d'une base déjà existante pour réaliser notre propre logiciel, nous utilisons seulement la librairie fournie par les développeurs du LeapMotion.  
 
-Nous devrons livrer un logiciel fonctionnel et déployable avec lequel sera disponible une interaction complète via une interface graphique et une interface en ligne de commande (ou CLI).
+Nous devrons livrer un logiciel fonctionnel et déployable avec lequel sera disponible une interaction complète via une interface graphique et une interface en ligne de commande (ou CLI) avec le contrôleur LeapMotion. Ces interactions nous permettrons alors de pouvoir lancer un script (suite de commandes) et ainsi de réaliser des tâches à partir d'un seul mouvement.
 
 Celui-ci devra permettre à l'utilisateur de :
 - Gérer ses scripts (créer, modifier, lire, mettre à jour et supprimer les scripts et leurs gestes déclencheurs)
@@ -72,6 +72,7 @@ Ce logiciel a plusieurs objectifs :
 ### Estimation des grandes étapes et dates butoirs
 
 ![Image](img/Etapes.png)  
+
 
 ### Organisation de l'équipe et du travail
 
