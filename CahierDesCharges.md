@@ -84,9 +84,9 @@ Les outils de conceptions de l'équipe seront :
 
 - **Communication:** Discord / BBB / Teams
 - **Version Control:** Git/GitLab/GitKraken/CircleCI
-- **Éditeur:** IntelliJ IDEA, VSCode, Sublime Text //TODO Add sql
+- **Éditeur:** IntelliJ IDEA, VSCode, Sublime Text, DBeaver
 - **Matériel:** Ordinateurs personnels (Windows/Linux), LeapMotion
-- **Langage:** Java, JavaFx, Spring(API), MarkDown
+- **Langage:** Java, JavaFx, Spring(API), JavaScript(React),MarkDown
 - **Design:** Adobe XD, Balsamiq, Photoshop
 
 -------------------
