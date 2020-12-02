@@ -127,7 +127,7 @@ Lors de la réalisation de ce projet, nous faisons face à différentes sortes d
 Nous pouvons relever les difficultés du travail en distanciel durant l'intégralité de la première période.
 Entre autre, on note l'utilisation de nos ordinateurs personnels comme outils principaux. La récupération des LeapMotion en situation de confinement. Les connexions internet instables et limitées de nos résidences. L'impossibilité de contact humain entre les collaborateurs mais aussi avec le maître d'ouvrage qui complexifie la communication et ralentit le processus de développement.  
 
-Nous faisons aussi face à des contraintes de temps, le projet ayant des dates butoirs à respecter. Nous devons aussi prendre en compte le temps de réalisation de projets scolaires parallèles et des cours universitaires.
+Nous faisons aussi face à des contraintes de temps, le projet ayant des dates butoirs à respecter. Nous devons également prendre en compte le temps de réalisation de projets scolaires parallèles et des cours universitaires.
 
 ### Contraintes sur l'utilisation du produit
 
