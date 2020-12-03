@@ -81,4 +81,8 @@ Réunion avec les membres de l'équipe. Choix des backlogs a réalisé pour le s
 
 Compréhension de l'environnement de travail ReactJs. Compréhension de l'architecture frontEnd du projet. Documentation sur les outils de travails. Première ébauche de vue.
 
+- **03/12/2020 || (1h30)** 
+
+Elaboration de la page de connexion (pas fini). 
+
 ---
