@@ -32,3 +32,6 @@ Fort intérêt pour la programmation BackEnd, je m'orienterait vers le développ
 ## Sprint 2 -- Semaine 3
 
 - **30/11/2020 [4h]** Réunion et planification du prochain sprint, organisation des futurs issues. Mise en place de l'environnement pour l'équipe FrontEnd et pitch rapide sur les technologies (Electron, React, TypeSprict, ...) Définition du Diagramme BackEnd pour l'Event Emitter
+- **01/12/2020 [1h]** Relecture et correction du Cahier des Charges
+- **02/12/2020 [2h]** Explication du principe ReactJS et du dévelopement TypeScript
+- **03/12/2020 [1h]** Suite de l'explication du principe ReactJS et typeScript
