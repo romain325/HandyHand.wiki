@@ -77,5 +77,8 @@ Présentation de la démo 1.
 
 Réunion avec les membres de l'équipe. Choix des backlogs a réalisé pour le sprint suivant. Discussion avec le tuteur du projet des backlogs a réalisé.  Réécritures des backlogs. Mise en place de l'environnement pour le FrontEnd pour commencer a travaillé le code de l'interface.
 
+- **03/12/2020 || (2h)** 
+
+Compréhension de l'environnement de travail ReactJs. Compréhension de l'architecture frontEnd du projet. Documentation sur les outils de travails. Première ébauche de vue.
 
 ---
