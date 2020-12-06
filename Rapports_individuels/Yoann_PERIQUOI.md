@@ -46,3 +46,5 @@ Vendredi 27/11 **(1h)** : Démonstration n°1 avec le responsable de projet. Pr�
 Lundi 30/11 **(4h)** : Réunion pour la planification et la sélection des backlogs pour le sprint 2. Réunion avec le responsable de projet pour la mise en place du sprint 2. Conception collective sur la mise en place d'un système d'événements.
 
 Mardi 01/12 **(2h)** : Révision du cahier des charges en vue de la rendu pour la gestion de projet
+
+Dimanche 06/12 **(4h)** : Report des brouillons des diagrammes fait sur draw.io sur le logiciel starUML afin de plus visibilité et report de l'architecture actuel du programme dans le fichier. Exploration de l'API "Process Builder" afin de se renseigner sur les méthodes pour lancer un script depuis Java. Début d'implémentation. 
