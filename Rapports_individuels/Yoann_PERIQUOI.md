@@ -43,4 +43,6 @@ Vendredi 27/11 **(1h)** : Démonstration n°1 avec le responsable de projet. Pr�
 
 ## Sprint 2 -- Semaine 3
 
-Lundi 30/11 : Réunion pour la planification et la sélection des backlogs pour le sprint 2. Réunion avec le responsable de projet pour la mise en place du sprint 2. Conception collective sur la mise en place d'un système d'événements.
+Lundi 30/11 **(4h)** : Réunion pour la planification et la sélection des backlogs pour le sprint 2. Réunion avec le responsable de projet pour la mise en place du sprint 2. Conception collective sur la mise en place d'un système d'événements.
+
+Mardi 01/12 **(2h)** : Révision du cahier des charges en vue de la rendu pour la gestion de projet
