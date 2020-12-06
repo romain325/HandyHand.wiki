@@ -37,3 +37,5 @@ D'après la répartition des tâches, je vais principalement travaillé sur le n
 26/11/2020 (4h) : Codage de fonctions pour connaître le pourcentage de serrage des doigts. Après m'être rendu compte que finalement les fonctionnalités sont disponibles sur mon ordinateur, j'ai créé des méthodes qui permettent d'avoir le pourcentage de serrage du bout des doigts, mais également du départ des doigts. Ceci vient avec des méthodes pour savoir si les doigts sont pliés ou tendus.
 
 02/12/2020 (15m) : Relecture du cahier des charges, pour vérifier les fautes et si tout va bien avant de le rendre.
+
+06/12/2020 (1h) : Création de la classe FingerReconizer, avec différentes méthodes pour avoir des informations sur la courbure des doigts. Création de la classe HandReconizer, avec différentes méthodes pour avoir des informations sur la forme que représente la main
