@@ -35,3 +35,4 @@ Fort intérêt pour la programmation BackEnd, je m'orienterait vers le développ
 - **01/12/2020 [1h]** Relecture et correction du Cahier des Charges
 - **02/12/2020 [2h]** Explication du principe ReactJS et du dévelopement TypeScript
 - **03/12/2020 [1h]** Suite de l'explication du principe ReactJS et typeScript
+- **06/12/2020 [3h]** Implémentation du système d'event en code réusable et plus "propre"
