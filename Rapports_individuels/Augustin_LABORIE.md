@@ -33,6 +33,5 @@ Lors de cette réunion nous avons discuté des choix techniques ainsi que de la 
 ## Sprint 2 -- Semaine 3
 - **30/11/2020 || [4h]** Réunion avec les membres de l'équipe. Choix des issues a traiter pour le sprint 2 . Discussion avec le tuteur du projet en vue d'une démo le 11/12. Réécritures des backlogs. Mise en place de l'environnement Electron et Reactjs.
 
-## Sprint 2 -- Semaine 3
 - **02/12/2020 || [2h]** Etude de la structure de ReactJS compréhension du système de single page.
 
