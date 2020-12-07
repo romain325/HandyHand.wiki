@@ -36,3 +36,7 @@ Fort intérêt pour la programmation BackEnd, je m'orienterait vers le développ
 - **02/12/2020 [2h]** Explication du principe ReactJS et du dévelopement TypeScript
 - **03/12/2020 [1h]** Suite de l'explication du principe ReactJS et typeScript
 - **06/12/2020 [3h]** Implémentation du système d'event en code réusable et plus "propre"
+
+## Sprint 2 -- Semaine 3
+
+- **07/12/2020 [5h]** Réunion, partage des travaux effectué durant la semaine et débuggage niveau React. Edition des rapports d'activités et du prévionnel personnel et commun.  
