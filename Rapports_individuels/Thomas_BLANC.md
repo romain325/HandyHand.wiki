@@ -85,4 +85,14 @@ Compréhension de l'environnement de travail ReactJs. Compréhension de l'archit
 
 Elaboration de la page de connexion (pas fini). 
 
+## *******Semaine 5*******
+
+- **07/12/2020 || (4h)** 
+
+Réunion avec les membres de l'équipe. Point sur l'avancement de chacun. Rappel des tâches à effectuer pour le sprint. Réunion avec le tuteur de stage. Reprise du code réaliser pour la page connexion, et réglage de nombreux problème lié a l'environnement Bootstrap.
+
+- **07/12/2020 || (2h)** 
+
+Vue de la connexion finis. Réunion avec les autres membres pour faire le prévisionnel de la semaine 5, 6 et 7.
+
 ---
