@@ -95,4 +95,13 @@ Réunion avec les membres de l'équipe. Point sur l'avancement de chacun. Rappel
 
 Vue de la connexion finis. Réunion avec les autres membres pour faire le prévisionnel de la semaine 5, 6 et 7.
 
+- **09/12/2020 || (2h)** 
+
+Vue de la page d'enregistrement et commencement de la page script.
+
+- **10/12/2020 || (6h)**
+
+Réalisations et finalisation de toutes les vues Scripts, MesScripts, AjouterScript, Connexion, Enregistrement et mise au propres d'une navigation pour la démo 2.
+
+
 ---
