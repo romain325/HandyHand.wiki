@@ -35,3 +35,13 @@ Lors de cette réunion nous avons discuté des choix techniques ainsi que de la 
 
 - **02/12/2020 || [2h]** Etude de la structure de ReactJS compréhension du système de single page.
 
+## Sprint 2 -- Semaine 4
+
+- **07/12/2020 || [4h]** Réunion avec les membres de l'équipe. Point sur l'avancement de chacun. Réunion avec le tuteur de stage.Réglage de nombreux problème lié a l'environnement React-Bootstrap qui ont mené à l'instalation d'un nouvel OS.
+
+- **09/12/2020 || [2h]** Tentative de création d'un menu déroulant et d'une navbar présente sur toutes les vues (en cours mais très complexe)
+
+- **10/12/2020 || [6h]** Navbar oppérationelle et adaptée à la taille de la fenêtre, les routes ne sont pas toutes oppérationneles et le menu a une implémentation basique. 
+
+
+
