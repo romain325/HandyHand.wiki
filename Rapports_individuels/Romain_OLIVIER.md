@@ -41,3 +41,4 @@ Fort intérêt pour la programmation BackEnd, je m'orienterait vers le développ
 
 - **07/12/2020 [5h]** Réunion, partage des travaux effectué durant la semaine et débuggage niveau React. Edition des rapports d'activités et du prévionnel personnel et commun.  
 - **09/12/2020 [6h]** Refactor complet du code pour les mouvements de mains et mise en place d'un code extensible à la modification (Portbalité + Pluginable). Discussion sur l'orientation et les futurs taches. Lecture de documentation TypeScript react et mise en place de hook
+- **10/12/2020 [1h]** Ecriture d'une SideBar React pour FrontEnd
