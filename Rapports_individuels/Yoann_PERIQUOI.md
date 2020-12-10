@@ -47,4 +47,14 @@ Lundi 30/11 **(4h)** : Réunion pour la planification et la sélection des backl
 
 Mardi 01/12 **(2h)** : Révision du cahier des charges en vue de la rendu pour la gestion de projet
 
-Dimanche 06/12 **(4h)** : Report des brouillons des diagrammes fait sur draw.io sur le logiciel starUML afin de plus visibilité et report de l'architecture actuel du programme dans le fichier. Exploration de l'API "Process Builder" afin de se renseigner sur les méthodes pour lancer un script depuis Java. Début d'implémentation. 
+Dimanche 06/12 **(4h)** : Report des brouillons des diagrammes fait sur draw.io sur le logiciel starUML afin de plus visibilité et report de l'architecture actuel du programme dans le fichier. Exploration de l'API "Process Builder" afin de se renseigner sur les méthodes pour lancer un script depuis Java. Début d'implémentation.
+
+## Sprint 2 -- Semaine 4
+
+Lundi 07/12 **(4h)** : Réunion et partage du travail fait pendant la semaine précédente. Refactor minime de la partie Gesture avec Emrick puis immplémentation du lancement de script.
+
+Mardi 08/12 **(3h)** : Rédaction du prévisionnel commun pour les semaines 5-6-7 et de son Gantt.
+
+Mercredi 09/12 **(5h)** : Refactor complet du code pour les mouvements de mains et mise en place d'un code extensible à la modification (Portbalité + Pluginable). Discussion sur l'orientation et les futurs taches avec Romain.
+
+Jeudi 10/12 **(1h)** : Révision final du code de Emrick sur les Gesture avec lui et Romain.
