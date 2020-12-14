@@ -38,6 +38,12 @@ D'après la répartition des tâches, je vais principalement travaillé sur le n
 
 ## Sprint 2 :
 
+30/11/2020 (1h) : Réunion avec les membres : Report de tout le travail effectué lors de la semaine, définition des questions à poser au responsable.
+
+30/11/2020 (1h) : Réunion avec les membres et le responsable : Compte-rendu du travail que l'équipe a fournit et remarques sur le travail effectué, tout en ayant posé certaines questions
+
+30/11/2020 (2h) : Conception collective sur la mise en place d'un système d'événements : Écriture du diagramme de Classe pour la partie événement
+
 02/12/2020 (15m) : Relecture du cahier des charges, pour vérifier les fautes et si tout va bien avant de le rendre.
 
 06/12/2020 (1h) : Création de la classe FingerReconizer, avec différentes méthodes pour avoir des informations sur la courbure des doigts. Création de la classe HandReconizer, avec différentes méthodes pour avoir des informations sur la forme que représente la main
