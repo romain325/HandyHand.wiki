@@ -16,3 +16,11 @@
 | *9.4.1.3* | *Page "Mes Scripts"* | M | 4h | En tant que client je veux avoir un rendu de la page "Mes Script", afin de visualiser celle-ci | None |
 | *9.4.1.3* | *Page "Ajouter un Script"* | M | 4h | En tant que client je veux avoir un rendu de la page "Ajouter un Script", afin de visualiser celle-ci | None |
 | *9.4.2* | *Réalisation de la navigation entre les pages* | L | 5h | En tant que client je veux pouvoir naviguer entre mes pages afin de valider l'ergonomie de l'application | None |
+| *9.4.3* | *Reprendre le code pour répondre aux exigences du client* | L | 8h | En tant que client je veux avoir l'interface qui me plaît afin que l'application me corresponde | None |
+| *9.4.5* | *Navigations entre les pages* | M | 4h | En tant que client je veux pouvoir naviguer afin que l'application soit ergonomique | None |
+| *9.4.4* | *Interactions des pages* | L | 30h | En tant que client je veux pouvoir interagir avec les boutons présents afin que l'application soit interactive | None |
+| *9.4.4.1* | *Interactions page Accueil* | L | 28h | En tant que client je veux pouvoir interagir avec les boutons ou autres cliquables présents afin que l'application soit interactive | None |
+| *9.4.4.2* | *Interactions page Script* | S | 7h | En tant que client je veux pouvoir interagir avec les boutons ou autres cliquables présents afin que l'application soit interactive | None |
+| *9.4.4.3* | *Interactions page Mes Scripts* | S | 7h | En tant que client je veux pouvoir interagir avec les boutons ou autres cliquables présents afin que l'application soit interactive | None |
+| *9.4.4.4* | *Interactions page Ajouter script* | S | 7h | En tant que client je veux pouvoir interagir avec les boutons ou autres cliquables présents afin que l'application soit interactive | None |
+| *9.4.4.5* | *Interactions page Connexion/Enregistrement* | S | 7h | En tant que client je veux pouvoir interagir avec les boutons ou autres cliquables présents afin que l'application soit interactive | None |
