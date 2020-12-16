@@ -43,3 +43,10 @@ Fort intérêt pour la programmation BackEnd, je m'orienterait vers le développ
 - **09/12/2020 [6h]** Refactor complet du code pour les mouvements de mains avec Yoann et mise en place d'un code extensible à la modification (Portbalité + Pluginable). Discussion sur l'orientation et les futurs taches. Lecture de documentation TypeScript react et mise en place de hook
 - **10/12/2020 [1h]** Ecriture d'une SideBar React pour FrontEnd
 - **10/12/2020 [3h]** Ecriture d'une contentPage pour simplifier utilisation. Correction de bug lié à React.  
+- **11/12/2020 [1h]** Sprint 2
+
+## Sprint 3 -- Semaine 5
+
+- **15/12/2020 [4h]** Réunion, partage des travaux effectué durant la semaine et débuggage niveau React. Edition des rapports d'activités et du prévionnel personnel et commun.  
+- **16/12/2020 [2h]** Travail en équipe avec Yoann afin de réaliser l'interaction JSON complète
+
