@@ -49,4 +49,5 @@ Fort intérêt pour la programmation BackEnd, je m'orienterait vers le développ
 
 - **15/12/2020 [4h]** Réunion, partage des travaux effectué durant la semaine et débuggage niveau React. Edition des rapports d'activités et du prévionnel personnel et commun.  
 - **16/12/2020 [2h]** Travail en équipe avec Yoann afin de réaliser l'interaction JSON complète
+- **18/12/2020 [2h]** Changement de libraire json pour l'utilisation de GSON, reprise de code
 
