@@ -58,3 +58,9 @@ Mardi 08/12 **(3h)** : Rédaction du prévisionnel commun pour les semaines 5-6-
 Mercredi 09/12 **(5h)** : Refactor complet du code pour les mouvements de mains et mise en place d'un code extensible à la modification (Portbalité + Pluginable). Discussion sur l'orientation et les futurs taches avec Romain.
 
 Jeudi 10/12 **(1h)** : Révision final du code de Emrick sur les Gesture avec lui et Romain.
+
+## Sprint 3 -- Semaine 5
+
+Lundi 15/12 **(4h)** : Réunion avec les membres de l'équipe. Point sur l'avancement de chacun. Rappel des tâches à effectuer pour le sprint. Réunion avec le tuteur de projet. Exploration sur le Framework JSON-simple et démarrage de l'implémentation.
+
+Mardi 16/12 **(2h)** : Travail en équipe avec Romain afin de réaliser l'interaction JSON complète
