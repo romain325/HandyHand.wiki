@@ -103,5 +103,16 @@ Vue de la page d'enregistrement et commencement de la page script.
 
 Réalisations et finalisation de toutes les vues Scripts, MesScripts, AjouterScript, Connexion, Enregistrement et mise au propres d'une navigation pour la démo 2.
 
+## *******Semaine 6*******
+
+- **14/12/2020 || (4h)** 
+
+Réunion avec les membres de l'équipe. Point sur l'avancement de chacun. Rappel des tâches à effectuer pour le sprint. Réunion avec le tuteur de stage. Ecritures de nouveau backlogs. Reprises des remarques du tuteur et améliorations des vues.
+
+- **17/12/2020 || (3h)** 
+
+Implémentation navigations par le menu entre les vues scripts, Mes scripts (navigation vers accueil pas faite car vue manquante). Reprise des CardBoards et de la vue scripts.
+
+
 
 ---
