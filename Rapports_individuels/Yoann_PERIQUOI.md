@@ -64,3 +64,5 @@ Jeudi 10/12 **(1h)** : Révision final du code de Emrick sur les Gesture avec lu
 Lundi 15/12 **(4h)** : Réunion avec les membres de l'équipe. Point sur l'avancement de chacun. Rappel des tâches à effectuer pour le sprint. Réunion avec le tuteur de projet. Exploration sur le Framework JSON-simple et démarrage de l'implémentation.
 
 Mardi 16/12 **(2h)** : Travail en équipe avec Romain afin de réaliser l'interaction JSON complète
+
+Dimanche 20/12 **(1h30)** : Ajout de l'interaction JSON/ Persistance aux diagrammes de conception
