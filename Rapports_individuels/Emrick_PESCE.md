@@ -53,3 +53,21 @@ D'après la répartition des tâches, je vais principalement travaillé sur le n
 09/12/2020 (3h) : J'ai essayé d'améliorer la reconnaissance des gestes en améliorant la précision du pourcentage de courbure des doigts trouvé. Cependant, ceci n'a pas totalement fonctionné.
 
 10/12/2020 (2h) : Après réflexion je suis parti sur une tout autre méthode pour trouver le pourcentage de courbure des doigts, et ceci a fonctionné, bien que la précision ne soit pas ultra grande, elle est suffisante.
+
+## Sprint 3 :
+
+20/12/20 (2h) : Ajout des commentaires dans les parties de la reconnaissance des mains
+
+20/12/20 (3h) : Ajout d'une méthode pour savoir quand les bouts des doigts se touchent
+
+21/12/20 (1h) : Ajout d'une méthode pour savoir quand le bout des os intermediaires des index se touchent. Ajout des méthodes pour savoir quand une main fait un rond avec son index et sont pouce. Ajout d'une méthode pour savoir quand deux mains forment un coeur.
+
+21/12/20 (1h) : J'ai essayé de réparer la méthode handFuck.
+
+21/12/20 (1h) : Modification des valeurs pour la reconnaissance du début des doigts pliés (car les valeurs n'étaient pas corrects) ; Modification du handFuck pour être réparé
+
+21/12/20 (1h) : Création méthode permettant de savoir si deux mains forment un O; Début création méthode permettant de savoir si deux mains forment le signe Jull
+
+22/12/20 (1h) : Ajout d'une méthode pour savoir si l'index et le majeur sont collés. Ajout d'une méthode pour savoir si 2 mains sont collés par le petit doigt. Terminaison de la méthode de reconnaissance du signe de Jull
+
+23/12/20 (1h30) : Ajout de certains commentaires pour les fonctions crées. Modification du diagramme de classe pour ajouter les méthodes implémentées. Merge de la branche principale avec SimpleGesture
