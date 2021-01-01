@@ -66,3 +66,6 @@ Lundi 15/12 **(4h)** : Réunion avec les membres de l'équipe. Point sur l'avanc
 Mardi 16/12 **(2h)** : Travail en équipe avec Romain afin de réaliser l'interaction JSON complète
 
 Dimanche 20/12 **(1h30)** : Ajout de l'interaction JSON/ Persistance aux diagrammes de conception
+
+## Sprint 4 -- Semaine 6
+Vendredi 01/01 **(6h)** : réalisation des documents commun pour la gestion de projet
