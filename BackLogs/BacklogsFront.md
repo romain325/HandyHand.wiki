@@ -24,3 +24,6 @@
 | *9.4.4.3* | *Interactions page Mes Scripts* | S | 7h | En tant que client je veux pouvoir interagir avec les boutons ou autres cliquables présents afin que l'application soit interactive | None |
 | *9.4.4.4* | *Interactions page Ajouter script* | S | 7h | En tant que client je veux pouvoir interagir avec les boutons ou autres cliquables présents afin que l'application soit interactive | None |
 | *9.4.4.5* | *Interactions page Connexion/Enregistrement* | S | 7h | En tant que client je veux pouvoir interagir avec les boutons ou autres cliquables présents afin que l'application soit interactive | None |
+| *9.4.6* | *Création page Settings* | M | 3h | En tant que client je veux avoir une page de paramètres afin de paramétrer celle-ci selon mes préférences  | None |
+| *9.4.7* | *Récupération vue caméra* | S | 2h | En tant que client je veux avoir sur la page d'accueil un rendu caméra du leap motion afin de savoir si celle si fonctionne bien et aussi pour un coté esthétique  | None |
+| *9.4.8* | *Deux modes visuel* | M | 3h | En tant que client je veux avoir sur la page script et mes script deux choix d'affichage afin de choisir selon mes préférences  | None |
