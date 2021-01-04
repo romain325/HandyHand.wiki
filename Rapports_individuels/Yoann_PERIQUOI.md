@@ -69,3 +69,4 @@ Dimanche 20/12 **(1h30)** : Ajout de l'interaction JSON/ Persistance aux diagram
 
 ## Sprint 4 -- Semaine 6
 Vendredi 01/01 **(6h)** : réalisation des documents commun pour la gestion de projet
+Lundi 04/01 **(4h)** : Complétion des documents pour la gestion de projet et exploration sur les API Rest, mise en place de Spring Boot
