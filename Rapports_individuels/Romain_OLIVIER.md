@@ -54,9 +54,10 @@ Fort intérêt pour la programmation BackEnd, je m'orienterait vers le développ
 ## Sprint 3 -- Semaine 6
 
 - **23/12/2020 [2h]** Correction de bugs et amélioration du code
-- **27/12/2020 [1h]** Réunion d'avancement et discussion quant à l'avancement du projet avec les autres membres de l'équipe
+- **27/12/2020 [1h]** Réunion d'avancement et discussion quant à l'avancement du projet avec les autres membres de l'équipe  
 
-## Sprint 4 -- Semaine 7
+## Sprint 4 -- Semaine 7  
 
 - **28/12/2020 [1h30]** Réunion et définition du nouveau sprint
 - **04/01/2021 [4h]** Mise en place d'un REST API (initialement RESTEasy ou RestX, au final Spring Boot pour sa simplicité et la connaissance préalable que j'ai sur ce framework)
+- **04/01/2021 [1h]** Gestion de pojet, remplissage de papier
