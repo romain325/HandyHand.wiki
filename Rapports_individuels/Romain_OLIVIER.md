@@ -59,4 +59,4 @@ Fort intérêt pour la programmation BackEnd, je m'orienterait vers le développ
 ## Sprint 4 -- Semaine 7
 
 - **28/12/2020 [1h30]** Réunion et définition du nouveau sprint
-- **04/01/2021 [1h30]** Gestion de projets (Prévisionnel majoriterement)
+- **04/01/2021 [4h]** Mise en place d'un REST API (initialement RESTEasy ou RestX, au final Spring Boot pour sa simplicité et la connaissance préalable que j'ai sur ce framework)
