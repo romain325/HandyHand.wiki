@@ -71,3 +71,8 @@ D'après la répartition des tâches, je vais principalement travaillé sur le n
 22/12/20 (1h) : Ajout d'une méthode pour savoir si l'index et le majeur sont collés. Ajout d'une méthode pour savoir si 2 mains sont collés par le petit doigt. Terminaison de la méthode de reconnaissance du signe de Jull
 
 23/12/20 (1h30) : Ajout de certains commentaires pour les fonctions crées. Modification du diagramme de classe pour ajouter les méthodes implémentées. Merge de la branche principale avec SimpleGesture
+
+
+## Sprint 4 :
+
+04/01/21 (4h) : Documentation sur les API Rest. Mise à jour de certains documents de SI.
