@@ -75,4 +75,4 @@ D'après la répartition des tâches, je vais principalement travaillé sur le n
 
 ## Sprint 4 :
 
-04/01/21 (4h) : Documentation sur les API Rest. Mise à jour de certains documents de SI.
+04/01/21 (4h) : Documentation sur les API Rest. Mise à jour de certains documents de Gestion de Projet.
