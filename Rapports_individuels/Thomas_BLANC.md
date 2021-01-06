@@ -32,9 +32,6 @@ Réunion avec les autres membres, vote du chef d'équipe, définition du cahier 
 
 Prise en main de Figma, et élaboration de la page d'accueil. Lecture de la suite de ScrumTranchees.
 
----
-
-
 ## *******Semaine 2*******
 
 - **16/11/2020 || (4h)** 
@@ -53,8 +50,6 @@ Réalisations de deux personnas représentant deux classes d'utilisateurs diffé
 
 Réalisations des sketchs des nouvelles fenêtres. Recherches de documentations et d'application crée avec le langage Electron qui sera le langage utilisé pour concevoir l'interface.
 
----
-
 ## *******Semaine 3*******
 
 - **24/11/2020 || (4h)** 
@@ -68,8 +63,6 @@ Réunion avec les membres de l'équipe pour préparer la démo du vendredi 27/11
 - **27/11/2020 || (1h)** 
 Présentation de la démo 1.
 
-
----
 
 ## *******Semaine 4*******
 
@@ -113,6 +106,13 @@ Réunion avec les membres de l'équipe. Point sur l'avancement de chacun. Rappel
 
 Implémentation navigations par le menu entre les vues scripts, Mes scripts (navigation vers accueil pas faite car vue manquante). Reprise des CardBoards et de la vue scripts.
 
+
+
+## *******Semaine 6*******
+
+- **06/01/2020 || (4h)** 
+
+Création de la page paramètres avec la possibilité de choisir le chemin de l'exécutable. Réécritures de nouveaux backlogs, avec les nouvelles boards.
 
 
 ---
