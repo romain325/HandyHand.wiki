@@ -4,6 +4,7 @@
 
 Étudiant en 2nd année de DUT Informatique passionné par la programmation.
 Fort intérêt pour la programmation BackEnd, je m'orienterait vers le développement du noyau et de ces interactions.
+Ayant des connaissances préalables en React et SpringBoot, je joue aussi un rôle de soutient à mes camarades.
 
 --------------
 
@@ -61,3 +62,6 @@ Fort intérêt pour la programmation BackEnd, je m'orienterait vers le développ
 - **28/12/2020 [1h30]** Réunion et définition du nouveau sprint
 - **04/01/2021 [4h]** Mise en place d'un REST API (initialement RESTEasy ou RestX, au final Spring Boot pour sa simplicité et la connaissance préalable que j'ai sur ce framework)
 - **04/01/2021 [1h]** Gestion de pojet, remplissage de papier
+- **07/01/2021 [2h]** Développement REST API en Spring java (gestion Scripts/Executable)
+- **07/01/2021 [2h]** Développement d'une page interactive React (FrontEnd)
+
