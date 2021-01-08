@@ -64,4 +64,6 @@ Ayant des connaissances préalables en React et SpringBoot, je joue aussi un rô
 - **04/01/2021 [1h]** Gestion de pojet, remplissage de papier
 - **07/01/2021 [2h]** Développement REST API en Spring java (gestion Scripts/Executable)
 - **07/01/2021 [2h]** Développement d'une page interactive React (FrontEnd)
+- **08/01/2021 [1h]** Développement REST API en Spring java (Rendu Image et leapState)
+
 
