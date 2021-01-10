@@ -73,3 +73,6 @@ Vendredi 01/01 **(6h)** : réalisation des documents commun pour la gestion de p
 Lundi 04/01 **(4h)** : Complétion des documents pour la gestion de projet et exploration sur les API Rest, mise en place de Spring Boot
 
 Mardi 05/01 et Mercredi 06/01 **(6h)** : Finalisation des documents commun pour la gestion de projet
+
+Vendredi 08/01 **(2h)** :  Développement REST API en Spring java (gestion Scripts/Executable)
+* 
