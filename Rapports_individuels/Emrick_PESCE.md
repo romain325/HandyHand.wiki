@@ -76,3 +76,4 @@ D'après la répartition des tâches, je vais principalement travaillé sur le n
 ## Sprint 4 :
 
 04/01/21 (4h) : Documentation sur les API Rest. Mise à jour de certains documents de Gestion de Projet.
+08/01/21 (1h) : J'ai regardé en essayant de comprendre lorsque Yoann et Romain développaient le REST API en Spring java (gestion Scripts/Executable)
