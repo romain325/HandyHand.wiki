@@ -77,3 +77,9 @@ D'après la répartition des tâches, je vais principalement travaillé sur le n
 
 04/01/21 (4h) : Documentation sur les API Rest. Mise à jour de certains documents de Gestion de Projet.
 08/01/21 (1h) : J'ai regardé en essayant de comprendre lorsque Yoann et Romain développaient le REST API en Spring java (gestion Scripts/Executable)
+
+## Sprint 5 :
+
+23/01/21 (1h) : Réflexion sur les différentes possibilités pour implémenter une nouvelle méthode de gestion des gestes, avec début de création d'un diagramme de classe
+
+24/01/21 (3h) : Ajout de méthodes pour l'API : La modification de scripts et exécutables. Ajouts permettant de gérer des exceptions dans les fichiers persistances (pour Scripts et Exécutables), et donc de même dans les RESTController (de ces deux mêmes).
