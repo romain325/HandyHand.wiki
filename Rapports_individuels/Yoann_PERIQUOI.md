@@ -67,7 +67,7 @@ Mardi 16/12 **(2h)** : Travail en équipe avec Romain afin de réaliser l'intera
 
 Dimanche 20/12 **(1h30)** : Ajout de l'interaction JSON/ Persistance aux diagrammes de conception
 
-## Sprint 4 -- Semaine 6
+## Sprint 3 -- Semaine 6
 Vendredi 01/01 **(6h)** : réalisation des documents commun pour la gestion de projet
 
 Lundi 04/01 **(4h)** : Complétion des documents pour la gestion de projet et exploration sur les API Rest, mise en place de Spring Boot
@@ -76,3 +76,9 @@ Mardi 05/01 et Mercredi 06/01 **(6h)** : Finalisation des documents commun pour 
 
 Vendredi 08/01 **(2h)** :  Développement REST API en Spring java (gestion Scripts/Executable)
 * 
+
+## Sprint 4 -- Semaine 7
+
+Samedi 23/01 **(1h)** : Exploration sur les moyens disponible pour la mis en place de la BDD et réalisation MLD de la BDD.
+
+Dimanche 24/01 **(2h)** : Mise en place partielle de la BDD en local avec Romain, Correction de certains retour de méthode de l'API pour être plus parlant et explication de comment implémenter des méthode de l'API à Emrick pour qu'il puisse le faire seul
