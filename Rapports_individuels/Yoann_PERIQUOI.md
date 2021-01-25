@@ -82,3 +82,7 @@ Vendredi 08/01 **(2h)** :  Développement REST API en Spring java (gestion Scrip
 Samedi 23/01 **(1h)** : Exploration sur les moyens disponible pour la mis en place de la BDD et réalisation MLD de la BDD.
 
 Dimanche 24/01 **(2h)** : Mise en place partielle de la BDD en local avec Romain, Correction de certains retour de méthode de l'API pour être plus parlant et explication de comment implémenter des méthode de l'API à Emrick pour qu'il puisse le faire seul
+
+## Sprint 5 -- Semaine 8
+
+Lundi 25/01 **(4h)** : Réunion avec l'équipe et le tuteur, débug des fonctions de l'api 
