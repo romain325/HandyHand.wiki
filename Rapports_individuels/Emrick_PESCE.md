@@ -86,3 +86,5 @@ D'après la répartition des tâches, je vais principalement travaillé sur le n
 24/01/21 (3h) : Ajout de méthodes pour l'API : La modification de scripts et exécutables. Ajouts permettant de gérer des exceptions dans les fichiers persistances (pour Scripts et Exécutables), et donc de même dans les RESTController (de ces deux mêmes).
 
 24/01/21 (1h) : Modification du diagramme de classe pour la nouvelle implémentation de la gestion des gestes
+
+25/01/21 (2h) : Recherches sur les matrices et la manière d'implémenter la nouvelle reconnaissance, avec la principale découverte étant que le leap motion permet de récupérer l'orientation (pitch yaw roll) de la paume de la main
