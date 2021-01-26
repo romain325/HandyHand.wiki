@@ -108,7 +108,7 @@ Implémentation navigations par le menu entre les vues scripts, Mes scripts (nav
 
 
 
-## *******Semaine 6*******
+## *******Semaine 7*******
 
 - **06/01/2020 || (4h)** 
 
@@ -121,7 +121,41 @@ La page d'accueil est dans le menu navigable et est navigable.
 
 - **10/01/2020 || (2h)** 
 
+Réglage de problèmes d'affichage de la page pour une meilleur ergonomie. 
+Mise en lien avec l'API REST réaliser par le backend pour récupérer l'image provenant du Leap Motion. Affichage de l'image sur la page d'accueil (si il y a un problème affichage d'une image par défaut.) 
 
+## *******Semaine 8*******
 
+- **11/01/2020 || (2h)** 
+
+Réunion avec l'équipe pour la démo. 
+Définissions des prochains backlogs définition du prochains Sprint.
+Organisations des choses a présenter pour la prochaine démo et des tâches à réalisé pour le prochain sprint.
+Préparation de la soutenance de mis parcours.  
+(semaines de partiels)
+
+## *******Semaine 9*******
+
+- **21/01/2020 || (2h)**
+
+Optimisation de code(refractor). 
+Amélioration de la responsivité de l'application pas traité correctement. 
+
+- **24/01/2020 || (4h)**
+
+Liens backend avec l'api rest pour charger les script disponible en local.
+(informations renvoyés par l'api rest non complètes donc affichage hasardeux pour la démo )
+Changement ergonomique, remplacer le switch de l'affichage grille/liste par des icones.
+
+## *******Semaine 10*******
+
+- **25/01/2020 || (4h)**
+
+Discussions avec l'équipe de projet, préparation de la démo.
+Organisation du travail pour le prochain sprint(définissions des nouveaux backlogs à réalisé).
+Définissions des choses a présenter pour la prochaine démo.
+Démo avec le tuteur de stage.
+Retour sur la soutenance.
+Travail responsivité de l'interface.
 
 ---
