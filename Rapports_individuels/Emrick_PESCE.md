@@ -88,3 +88,5 @@ D'après la répartition des tâches, je vais principalement travaillé sur le n
 24/01/21 (1h) : Modification du diagramme de classe pour la nouvelle implémentation de la gestion des gestes
 
 25/01/21 (2h) : Recherches sur les matrices et la manière d'implémenter la nouvelle reconnaissance, avec la principale découverte étant que le leap motion permet de récupérer l'orientation (pitch yaw roll) de la paume de la main
+
+26/01/21 (1h) : Recherches pour apprendre la translation, rotation et mise à l'échelles de matrices, avec notamment la découverte d'une classe Java Transform3D qui pourrait probablement servir, mais aussi d'un lien qui permet de comprendre la transformation 3d en java, qui faudra alors surement que je lise prochainement : https://www.developer.com/java/other/article.php/3717101/Understanding-Transforms-in-Java-3D.htm
