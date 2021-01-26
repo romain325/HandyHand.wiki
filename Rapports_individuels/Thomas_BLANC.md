@@ -114,5 +114,14 @@ Implémentation navigations par le menu entre les vues scripts, Mes scripts (nav
 
 Création de la page paramètres avec la possibilité de choisir le chemin de l'exécutable. Réécritures de nouveaux backlogs, avec les nouvelles boards.
 
+- **09/01/2020 || (1h)** 
+
+Création de la page d'accueil avec le switch qui dis si le leap motion est connecté ou pas(non fonctionnel). 
+La page d'accueil est dans le menu navigable et est navigable.
+
+- **10/01/2020 || (2h)** 
+
+
+
 
 ---
