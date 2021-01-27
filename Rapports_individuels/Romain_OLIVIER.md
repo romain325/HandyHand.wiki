@@ -70,3 +70,4 @@ Ayant des connaissances préalables en React et SpringBoot, je joue aussi un rô
 ## Sprint 5 -- Semaine 8
 
 - **25/01/2021 [7h]** Réunion, Avancement React, refactor API, Adaptation React
+- **26/01/2021 [2h]** Form POST, transformation des fonctions d'API en classe pour lisibilité et simplicité
