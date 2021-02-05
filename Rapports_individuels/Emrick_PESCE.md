@@ -90,3 +90,23 @@ D'après la répartition des tâches, je vais principalement travaillé sur le n
 25/01/21 (2h) : Recherches sur les matrices et la manière d'implémenter la nouvelle reconnaissance, avec la principale découverte étant que le leap motion permet de récupérer l'orientation (pitch yaw roll) de la paume de la main
 
 26/01/21 (1h) : Recherches pour apprendre la translation, rotation et mise à l'échelles de matrices, avec notamment la découverte d'une classe Java Transform3D qui pourrait probablement servir, mais aussi d'un lien qui permet de comprendre la transformation 3d en java, qui faudra alors surement que je lise prochainement : https://www.developer.com/java/other/article.php/3717101/Understanding-Transforms-in-Java-3D.htm
+
+26/01/21 (30m) : Lecture du lien précédent
+
+27/01/21 (1h15) : Lecture du lien
+
+30/01/21 (1h) : Lecture du lien, puis j'ai remarqué que l'outil utilisait n'était plus vraiment disponible
+
+30/01/21 (2h) : Essaie de différentes manières pour translate, rotate et scale les vecteurs de la main. Fonctionne avec translate et scale, mais pas rotate
+
+30/01/21 (1h) : Essaie de faire le rotate mais ne fonctionne toujours pas
+
+31/01/21 (4h) : Différents essaies pour le rotate, mais cela n'a encore rien donné
+
+02/02/21 (30m) : Recherches pour le rotate
+
+03/02/21 (1h30) : Recherches pour finalement trouver une matrice de rotation suivant un axe quelconque, qui m’a permit de normaliser les vecteurs de la main, bien qu’il reste certains légers bugs suivant la position, mais ceci n'est pas énorme
+
+04/02/21 (4h) : Refactor complet du code pour implémenter la normalisation avec EJML, bien que celui-ci ne soit pas complètement finit
+
+05/02/21 (2h) : Finalisation du refactor du code, pour que tout fonctionne comme avant, avec des commentaires pour une meilleure compréhension, et l’ajout de la mise à l’échelle (scaling). Celle-ci étant suivant la taille de l’os Métacarpal du majeur, où l’on donne la taille que l’on veut qu'il ait à la fin de la normalisation
