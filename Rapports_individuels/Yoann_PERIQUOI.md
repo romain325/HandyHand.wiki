@@ -86,3 +86,5 @@ Dimanche 24/01 **(2h)** : Mise en place partielle de la BDD en local avec Romain
 ## Sprint 5 -- Semaine 8
 
 Lundi 25/01 **(4h)** : Réunion avec l'équipe et le tuteur, débug des fonctions de l'api 
+Lundi 01/01 **(4h)** : Départ sur la mise en place de MongoDB, Réunion avec le tuteur sur la manière d'implémenter la normalisation des matrices
+Dimanche 07/01 **(4h)** : Mise en place de fonction de la BDD MongoDB, retard pris pénalisant la partie du front 
