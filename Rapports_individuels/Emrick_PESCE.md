@@ -110,3 +110,7 @@ D'après la répartition des tâches, je vais principalement travaillé sur le n
 04/02/21 (4h) : Refactor complet du code pour implémenter la normalisation avec EJML, bien que celui-ci ne soit pas complètement finit
 
 05/02/21 (2h) : Finalisation du refactor du code, pour que tout fonctionne comme avant, avec des commentaires pour une meilleure compréhension, et l’ajout de la mise à l’échelle (scaling). Celle-ci étant suivant la taille de l’os Métacarpal du majeur, où l’on donne la taille que l’on veut qu'il ait à la fin de la normalisation
+
+## Sprint 6 :
+
+08/02/21 (1h) : Création de la structure des os, doigts et mains, avec les commentaires. Cependant, elles n'ont pas encore été testées
