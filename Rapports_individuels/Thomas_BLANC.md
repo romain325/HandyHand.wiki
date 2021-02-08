@@ -126,7 +126,7 @@ Mise en lien avec l'API REST réaliser par le backend pour récupérer l'image p
 
 ## *******Semaine 8*******
 
-- **11/01/2020 || (2h)** 
+- **11/01/2020 || (4h)** 
 
 Réunion avec l'équipe pour la démo. 
 Définissions des prochains backlogs définition du prochains Sprint.
@@ -157,5 +157,39 @@ Définissions des choses a présenter pour la prochaine démo.
 Démo avec le tuteur de stage.
 Retour sur la soutenance.
 Travail responsivité de l'interface.
+
+- **26/01/2020 || (3h)**
+
+Réorganisation du projet des packages.
+Suppression de chose désormais inutiles.
+Redéfinissions des routes. 
+Refractor de l'ensemble du code.
+
+- **31/01/2020 || (2h)**
+
+Changements icones. 
+Travail sur la responsivité de l'interface. 
+Travail sur le listage des scripts en locaux en relation avec le back.
+
+## *******Semaine 11*******
+
+- **01/02/2020 || (4h)**
+
+Retour sur les backlogs passé.
+Point sur l'avancement du projet.
+Discussions avec le tuteur sur les matrices de la reconnaissance.
+
+
+- **01/02/2020 || (2h)**
+
+Affichage dans le header de la page du chemin non fonctionnelle.
+Reprise des cards pour leur adaptabilité a la taille de l'écran.
+Reprise des informations renvoyer lors de l'affichage des script locaux(Chemin d'accès=>Nom du fichier).
+
+- **07/02/2020 || (1h30)**
+
+Réunion avec l'équipe pour la démo a présenter le lendemain.
+Définissions du prochain sprint et des backlogs a réalisé, ainsi que les choses a présenter lors de la démo.
+
 
 ---
