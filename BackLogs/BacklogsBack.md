@@ -30,6 +30,7 @@
 | 10.4.4   | Gestion des scripts locaux | L        | 2h         | Je veux pouvoir gérer les différents script que je gard localement| None |
 | 10.4.5   | Gestion des scripts distant | L        | 3h         | Je veux pouvoir gérer les différents script en ligne afin de récupérer un environnement | None |
 | 10.4.6   | Gestion des executables locaux | L        | 2h         | Je veux pouvoir gérer les différents executables que je garde localement| None |
+| 10.4.7   | Gestion des utilisateurs | L        | 4h         | Je veux pouvoir gérer mon utilisateur et ces scripts | None |
 | 10.5     | **Préparation Démo**                 | L          | 0h          | Requière                                  | None                                                 |
 | 10.5.1   | *Démo Sprint 1*                      | L          | 6h         | Requière 1.5.1.*                          | None                                                 |
 | 10.5.1.1 | Visuel OpenCV for LeapVisual         | L          | 3h         | En tant que client je veux être capable d'obtenir un retour de ce qu'affiche la caméra afin de voir les capacités du Leap Motion                         | None                                                 |
