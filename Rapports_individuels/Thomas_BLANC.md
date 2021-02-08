@@ -180,7 +180,7 @@ Point sur l'avancement du projet.
 Discussions avec le tuteur sur les matrices de la reconnaissance.
 
 
-- **01/02/2020 || (2h)**
+- **04/02/2020 || (2h)**
 
 Affichage dans le header de la page du chemin non fonctionnelle.
 Reprise des cards pour leur adaptabilité a la taille de l'écran.
