@@ -71,3 +71,12 @@ Ayant des connaissances préalables en React et SpringBoot, je joue aussi un rô
 
 - **25/01/2021 [7h]** Réunion, Avancement React, refactor API, Adaptation React
 - **26/01/2021 [2h]** Form POST, transformation des fonctions d'API en classe pour lisibilité et simplicité
+
+## Sprint 5 -- Semaine 9
+
+- **01/02/2021[6h]** React/Backend/MongoDB
+(Fort manque d'informations et d'heures désolé)
+
+## Sprint 6 -- Semaine 10
+
+- **08/02/2021[4h]** Réunion, Correction REACT, reprise des backlogs
