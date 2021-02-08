@@ -80,3 +80,4 @@ Ayant des connaissances préalables en React et SpringBoot, je joue aussi un rô
 ## Sprint 6 -- Semaine 10
 
 - **08/02/2021[4h]** Réunion, Correction REACT, reprise des backlogs
+- **08/02/2021[2h]** Correction React, refactor code, implementation BD et registering
