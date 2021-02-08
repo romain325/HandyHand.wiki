@@ -26,4 +26,7 @@
 | *9.4.4.5* | *Interactions page Connexion/Enregistrement* | S | 7h | En tant que client je veux pouvoir interagir avec les boutons ou autres cliquables présents afin que l'application soit interactive | None |
 | *9.4.6* | *Création page Settings* | M | 3h | En tant que client je veux avoir une page de paramètres afin de paramétrer celle-ci selon mes préférences  | None |
 | *9.4.7* | *Récupération vue caméra* | S | 2h | En tant que client je veux avoir sur la page d'accueil un rendu caméra du leap motion afin de savoir si celle si fonctionne bien et aussi pour un coté esthétique  | None |
-| *9.4.8* | *Deux modes visuel* | M | 3h | En tant que client je veux avoir sur la page script et mes script deux choix d'affichage afin de choisir selon mes préférences  | None |
+| *9.4.8* | *Deux modes visuel* | M | 4h | En tant que client je veux avoir sur la page script et mes script deux choix d'affichage afin de choisir selon mes préférences  | None |
+| *9.4.9* | *Récupération et affichage scripts locaux* | L | 9h | En tant que client je veux avoir la possibilité de consulter mes scripts local afin de savoir lesquelles sont disponible à l'usage | None |
+| *9.4.10* | *Ajout d'un script* | L | 10h | En tant que client je veux avoir la possibilité d'ajouter un de mes script codé précédemment afin de pouvoir l'utiliser avec l'appareil leap motion | None |
+| *9.4.11* | *Récupération et affichage scripts en BDD* | L | 9h | En tant que client je veux avoir la possibilité de voir les scripts proposés par la communauté HandyHand afin de pouvoir récupérer leur scripts et les utilisé | None |
