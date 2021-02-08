@@ -25,7 +25,11 @@
 | 10.3.3   | Sauvegarder environnement utilisateur | XS         | ~h         | En tant que client je veux être capable d'enregistrer mon environnement aussi bien en local que sur une base de données distance afin d'accéder à mes données depuis n'importe où                    | Définir quoi prendre en compte                       |
 | 10.4     | **API Rest**                         | S          | 0h         | Requière 10.4.*                           | None                                                 |
 | 10.4.1   | Exploration docs                     | S          | 4h         | En tant que maîtrise d'œuvre nous voulons obtenir des connaissances sur la création d'une API Rest afin de l'implémenter plus efficacement       | Voir Spring                                          |
-| 10.4.2   | A définir                                | XXL        | 1h         | A définir                                    | None                                                 |
+| 10.4.2   | Définition des besoins avec le FrontEnd  | XXL        | 4h         | En tant que développeur FrontEnd je veux pouvoir afficher et envoyer des données afin de pouvoir utiliser l'application | Nonr |
+| 10.4.3   | Renvoi d'informations Lié au LeapMotion | XL        | 6h         | En tant que développeur je veux pouvoir voir la caméra du leap motion ou encore savoir si il est connecté |None |
+| 10.4.4   | Gestion des scripts locaux | L        | 2h         | Je veux pouvoir gérer les différents script que je gard localement| None |
+| 10.4.5   | Gestion des scripts distant | L        | 3h         | Je veux pouvoir gérer les différents script en ligne afin de récupérer un environnement | None |
+| 10.4.6   | Gestion des executables locaux | L        | 2h         | Je veux pouvoir gérer les différents executables que je garde localement| None |
 | 10.5     | **Préparation Démo**                 | L          | 0h          | Requière                                  | None                                                 |
 | 10.5.1   | *Démo Sprint 1*                      | L          | 6h         | Requière 1.5.1.*                          | None                                                 |
 | 10.5.1.1 | Visuel OpenCV for LeapVisual         | L          | 3h         | En tant que client je veux être capable d'obtenir un retour de ce qu'affiche la caméra afin de voir les capacités du Leap Motion                         | None                                                 |
