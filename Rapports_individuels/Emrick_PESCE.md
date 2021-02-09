@@ -114,3 +114,5 @@ D'après la répartition des tâches, je vais principalement travaillé sur le n
 ## Sprint 6 :
 
 08/02/21 (1h) : Création de la structure des os, doigts et mains, avec les commentaires. Cependant, elles n'ont pas encore été testées
+
+09/02/21 (1h30) : Essaie de tester les structures en ayant ajouté une manière d'enregistrer et de récupérer la structure dans un fichier, pour ensuite afficher le skelette de la main. Je n'ai pas réussi à utiliser correctement PAplet pour afficher qu'une seule image.
