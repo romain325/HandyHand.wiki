@@ -89,4 +89,12 @@ Lundi 25/01 **(4h)** : Réunion avec l'équipe et le tuteur, débug des fonction
 
 Lundi 01/01 **(4h)** : Départ sur la mise en place de MongoDB, Réunion avec le tuteur sur la manière d'implémenter la normalisation des matrices
 
-Dimanche 07/01 **(4h)** : Mise en place de fonction de la BDD MongoDB, retard pris pénalisant la partie du front 
+Dimanche 07/01 **(4h)** : Mise en place de fonction de la BDD MongoDB, retard pris pénalisant la partie du front
+
+## Sprint 6 -- Semaine 9
+
+Lundi 08/01 **(4h)** : Réunion avec le tuteur, reprise des backlogs avec l'équipe
+
+Lundi 08/01 **(3h)** : Réalisation des fonction d'authentification de l'utilisateur et finalisation de fonctions de l'API
+
+Mardi 09/01 **(1h)** : Relecture des backlogs et légère corrections
