@@ -118,3 +118,5 @@ D'après la répartition des tâches, je vais principalement travaillé sur le n
 09/02/21 (1h30) : Essaie de tester les structures en ayant ajouté une manière d'enregistrer et de récupérer la structure dans un fichier, pour ensuite afficher le skelette de la main. Je n'ai pas réussi à utiliser correctement PAplet pour afficher qu'une seule image.
 
 10/02/21 (1h) : Essaie de mise en oeuvre de la comparaison, bien que ne fonctionne pas
+
+18/02/21 (2h) : Modification de l'affichage de la main pour afficher une HandStructure fixe et la main dynamique en même temps. Ceci permet de voir les deux mains qu'on compare en même temps. Modifications de certains bugs, avec la correction de la comparaison des mains, et l'ajout d'une comparaison entre deux mains normalisées. La comparaison a l'air de fonctionnée, mais il faut plus de tests pour l'affirmer. Pour ça j'ai essayé de faire en sorte que lorsqu'on appuie sur une touche du clavier la comparaison se fasse avec la main actuelle, mais je n'ai pas réussi.
