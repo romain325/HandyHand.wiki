@@ -123,4 +123,6 @@ D'après la répartition des tâches, je vais principalement travaillé sur le n
 
 19/02/21 (1h30) : Ajout d'une classe DoubleHandStructure pour définir lorsque deux mains sont présentes dans le geste. Cette classe n'a pas encore été testée. Elle contient également des méthodes de comparaison. Elle possède tous les commentaires pour la javaDoc.
 
-19/20/21 (1h) : Grâce à l'aide de Yoann, on a pu ajouter la possibilité de modifier la main qui est comparée pendant que l'affichage est présent. En suivant ses indications pour faciliter la mise en place des structure dans la base de données, j'ai ajouté une classe qui contiendra une HandStructure ou DoubleHandStructure avec un id, nom et description. Elle possède tous les commentaires pour la javaDoc.
+19/02/21 (1h) : Grâce à l'aide de Yoann, on a pu ajouter la possibilité de modifier la main qui est comparée pendant que l'affichage est présent. En suivant ses indications pour faciliter la mise en place des structure dans la base de données, j'ai ajouté une classe qui contiendra une HandStructure ou DoubleHandStructure avec un id, nom et description. Elle possède tous les commentaires pour la javaDoc.
+
+19/02/21 (1h) : Ajout d'une classe Structure manager pour gérer différentes fonctionnalités liées à l'interface IDefineStructure, tel qu'une méthode pour récupérer une structure à partir d'une frame, ou encore pour comparer 2 IDefineGesture. Ajout également d'un affichage pour le DoubleHandStructure, avec les tests de comparaisons en même temps que l'affichage
