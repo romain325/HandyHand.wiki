@@ -81,3 +81,12 @@ Ayant des connaissances préalables en React et SpringBoot, je joue aussi un rô
 
 - **08/02/2021[4h]** Réunion, Correction REACT, reprise des backlogs
 - **08/02/2021[2h]** Correction React, refactor code, implementation BD et registering
+- **10/02/2021[1h]** Debugage
+- **14/02/2021[2h]** Ajout d'options
+
+## Sprint 6 -- Semaine 11
+
+- **15/02/2021[1h]** Ajout option react
+- **16/02/2021[2h]** Ajout option react
+- **20/02/2021[3h]** Ajout option et correction bug
+
