@@ -209,6 +209,8 @@ Documentation sur la doc et sur youtube.
 Documentation pour la Command Line Interface avec le langage python.
 Choix du langage de la cli qui sera python.
 
+## *******Semaine 13*******
+
 - **17/02/2020 || (2h00h)**
 
 Exploration du code du backend pour une implémentation CLI.
