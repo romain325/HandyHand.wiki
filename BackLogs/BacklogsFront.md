@@ -31,3 +31,4 @@
 | *9.4.10* | *Ajout d'un script* | L | 10h | En tant que client je veux avoir la possibilité d'ajouter un de mes script codé précédemment afin de pouvoir l'utiliser avec l'appareil leap motion | None |
 | *9.4.11* | *Récupération et affichage scripts en BDD* | L | 9h | En tant que client je veux avoir la possibilité de voir les scripts proposés par la communauté HandyHand afin de pouvoir récupérer leur scripts et les utilisé | None |
 | *9.4.12* | *Définition des besoins pour affiner l'API* | L | 3h | En tant que développeur je veux récupérer des informations utiles et précises | None |
+| *9.4.13* | *Création d'une Command Line Interface (CLI)* | XL | 12h | En tant que client je veux pouvoir utiliser mon application sans l'interface mais directement avec un terminal afin de pousser la portabilité de l'application | None |
