@@ -98,3 +98,10 @@ Lundi 08/01 **(4h)** : Réunion avec le tuteur, reprise des backlogs avec l'équ
 Lundi 08/01 **(3h)** : Réalisation des fonction d'authentification de l'utilisateur et finalisation de fonctions de l'API
 
 Mardi 09/01 **(1h)** : Relecture des backlogs et légère corrections
+
+Vendredi 19/02 **(1h)** : Aide vers Emrick pour définition de la structure
+
+Dimanche 21/02 **(2h)** : Début de développement des fonction de l'API pour les gesture
+
+Dimanche 21/02 **(1h)** : Réunion et définition des backlogs avec l'équipe
+
