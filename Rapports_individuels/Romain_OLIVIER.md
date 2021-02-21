@@ -89,4 +89,4 @@ Ayant des connaissances préalables en React et SpringBoot, je joue aussi un rô
 - **15/02/2021[1h]** Ajout option react
 - **16/02/2021[2h]** Ajout option react
 - **20/02/2021[3h]** Ajout option et correction bug
-
+- **21/02/2021[4h]** Création du CLI
