@@ -191,5 +191,26 @@ Reprise des informations renvoyer lors de l'affichage des script locaux(Chemin d
 Réunion avec l'équipe pour la démo a présenter le lendemain.
 Définissions du prochain sprint et des backlogs a réalisé, ainsi que les choses a présenter lors de la démo.
 
+## *******Semaine 12*******
+
+- **08/02/2020 || (4h)**
+
+Travail sur les backlogs.
+Réécriture pour une reprise de la méthode scrum light.
+Première documentation CLI.
+
+- **12/02/2020 || (2h30h)**
+
+Documentation sur la CLI avec le langage node.js. 
+Documentation sur la doc et sur youtube.
+
+- **12/02/2020 || (2h00h)**
+
+Documentation pour la Command Line Interface avec le langage python.
+Choix du langage de la cli qui sera python.
+
+- **17/02/2020 || (2h00h)**
+
+Exploration du code du backend pour une implémentation CLI.
 
 ---
