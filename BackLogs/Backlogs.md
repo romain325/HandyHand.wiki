@@ -18,3 +18,5 @@
 **9** | **FRONTEND** | XL | ~h | [BacklogsFront](Backlogs/BacklogsFront) | voir détails
 **10** | **BACKEND** | XL | ~h | [BacklogsBack](Backlogs/BacklogsBack) | voir détails
 **11**| **Ecriture du rapport**  | XL | 0h | En tant que maîtrise d'œuvre nous voulons rapporter le travaille qui a été réalisé lors du projet à notre client | None |
+**12**| **Conception de script test**  | L | 20h | En tant que développeur nous voulons avoir une base de script qui permette de tester notre application | None |
+**13**| **Protocole expérimental**  | M | 15h | En tant que développeur nous voulons avoir des données concrète sur l'efficacité de notre application | None |
