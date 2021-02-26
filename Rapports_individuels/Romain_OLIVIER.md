@@ -90,3 +90,9 @@ Ayant des connaissances préalables en React et SpringBoot, je joue aussi un rô
 - **16/02/2021[2h]** Ajout option react
 - **20/02/2021[3h]** Ajout option et correction bug
 - **21/02/2021[6h]** Création du CLI
+
+## Sprint 7 -- Semaine 12
+
+- **22/02/2021[2h]** Amélioration CLI ajout option db
+- **23/02/2021[2h]** Amélioration CLI ajout connexion
+- **24/02/2021[2h]** Débuggage API communication Structure
