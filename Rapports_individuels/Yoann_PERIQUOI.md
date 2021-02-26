@@ -105,3 +105,11 @@ Dimanche 21/02 **(2h)** : Début de développement des fonction de l'API pour le
 
 Dimanche 21/02 **(1h)** : Réunion et définition des backlogs avec l'équipe
 
+## Sprint 7 -- Semaine 9
+
+Lundi 22/02 **(4h)** : Réunion/Présentation avec le tuteur et développement de fonctions de l'API pour les gestures
+
+Mercredi 25/02 **(2h)** : Débug fonction de l'api avec modification de la structure afin d'éliminer des erreurs de cast
+
+Jeudi 26/02 **(1h)** : Finition de la fonction de l'api pour les gesture en BDD
+
