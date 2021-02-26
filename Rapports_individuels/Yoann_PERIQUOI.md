@@ -83,15 +83,18 @@ Samedi 23/01 **(1h)** : Exploration sur les moyens disponible pour la mis en pla
 
 Dimanche 24/01 **(2h)** : Mise en place partielle de la BDD en local avec Romain, Correction de certains retour de méthode de l'API pour être plus parlant et explication de comment implémenter des méthode de l'API à Emrick pour qu'il puisse le faire seul
 
-## Sprint 5 -- Semaine 8
+## Sprint 4 -- Semaine 8
 
 Lundi 25/01 **(4h)** : Réunion avec l'équipe et le tuteur, débug des fonctions de l'api 
+
+
+## Sprint 5 -- Semaine 9
 
 Lundi 01/01 **(4h)** : Départ sur la mise en place de MongoDB, Réunion avec le tuteur sur la manière d'implémenter la normalisation des matrices
 
 Dimanche 07/01 **(4h)** : Mise en place de fonction de la BDD MongoDB, retard pris pénalisant la partie du front
 
-## Sprint 6 -- Semaine 9
+## Sprint 5 -- Semaine 10 
 
 Lundi 08/01 **(4h)** : Réunion avec le tuteur, reprise des backlogs avec l'équipe
 
@@ -105,7 +108,7 @@ Dimanche 21/02 **(2h)** : Début de développement des fonction de l'API pour le
 
 Dimanche 21/02 **(1h)** : Réunion et définition des backlogs avec l'équipe
 
-## Sprint 7 -- Semaine 9
+## Sprint 6 -- Semaine 11
 
 Lundi 22/02 **(4h)** : Réunion/Présentation avec le tuteur et développement de fonctions de l'API pour les gestures
 
