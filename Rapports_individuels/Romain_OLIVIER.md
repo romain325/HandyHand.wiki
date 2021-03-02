@@ -96,3 +96,8 @@ Ayant des connaissances préalables en React et SpringBoot, je joue aussi un rô
 - **22/02/2021[2h]** Amélioration CLI ajout option db
 - **23/02/2021[2h]** Amélioration CLI ajout connexion
 - **24/02/2021[2h]** Débuggage API communication Structure
+
+## Sprint 7 -- Semaine 13
+
+- **01/03/2021[2h]** Debuggage Jackson Spring Structure
+- **02/03/2021[2h]** Resolution Bloquage Jackson Spring Structure
