@@ -116,3 +116,9 @@ Mercredi 25/02 **(2h)** : Débug fonction de l'api avec modification de la struc
 
 Jeudi 26/02 **(1h)** : Finition de la fonction de l'api pour les gesture en BDD
 
+Lundi 01/02 **(2h)** : Debuggage Jackson Spring Structure avec Romain
+
+Vendredi 05/02 **(4h)** : Ajout et débug de la synchronisation des environnement avec Romain
+
+
+
