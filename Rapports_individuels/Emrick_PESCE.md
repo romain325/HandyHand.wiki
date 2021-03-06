@@ -128,3 +128,23 @@ D'après la répartition des tâches, je vais principalement travaillé sur le n
 19/02/21 (1h) : Ajout d'une classe Structure manager pour gérer différentes fonctionnalités liées à l'interface IDefineStructure, tel qu'une méthode pour récupérer une structure à partir d'une frame, ou encore pour comparer 2 IDefineGesture. Ajout également d'un affichage pour le DoubleHandStructure, avec les tests de comparaisons en même temps que l'affichage
 
 21/02/21 (1h30) : Ajout d'un boolean dans GestureStructure permettant de définir si la reconnaissance pour DoubleHandStructure se fait avec ou sans la distance entre les deux mains. Ajout de la javadoc de pas mal de classes, normalement toutes celles que j'ai codé
+
+## Sprint 7 :
+
+24/02/21 (1h30) : Début écriture rapport : Partie Reconnaissance
+
+01/03/21 (1h) : Continuité écriture rapport : Partie Reconnaissance
+
+02/03/21 (2h) : Continuité écriture rapport : Partie Reconnaissance
+
+06/03/21 (2h) : Continuité écriture rapport : Partie Reconnaissance
+
+06/03/21 (1h) : Début écriture d'un script en python pour créer une signature en image .png
+
+06/03/21 (2h) : Continuité écriture rapport : Partie Reconnaissance
+
+06/03/21 (1h) : Finalisation script python pour signature
+
+06/03/21 (1h) : Continuité écriture rapport : Partie Reconnaissance. Jusque là, si on ne compte pas la relecture, et toutes les modifications à apporter pour être en corrélation avec le reste du rapport, j'ai écrit toute la première partie de la reconnaissance, c'est à dire tout ce qu'on a fait avant les matrices / structures des mains. Ainsi, il me reste cette partie avec la normalisation, création de structures...
+
+06/03/21 (45min) : Écriture d'un script python permettant de calculer le ping de notre connexion en faisant un ping sur google.com
