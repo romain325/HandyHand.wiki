@@ -120,5 +120,5 @@ Lundi 01/02 **(2h)** : Debuggage Jackson Spring Structure avec Romain
 
 Vendredi 05/02 **(4h)** : Ajout et débug de la synchronisation des environnement avec Romain
 
-
+Samedi 06/02 **(2h)** : Ajout des fonctions de l'association et dissociation de la reconnaissance des scripts
 
