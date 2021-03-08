@@ -228,9 +228,10 @@ Listage de la documentation a réalisé sur la fin de période.
 
 Réalisations d'un diagramme de cas d'utilisation pour la partie interface de l'application.
 
-- **27/02/2020 || (1h00h)**
+- **27/02/2020 || (2h30h)**
 
 Reprise du cas d'utilisation pour ajouter de nouvelle fonctionnalité.
+Elaboration du plan du rapport de stage 
 
 ## *******Semaine 15*******
 
