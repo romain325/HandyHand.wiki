@@ -103,3 +103,5 @@ Ayant des connaissances préalables en React et SpringBoot, je joue aussi un rô
 - **02/03/2021[2h]** Resolution Bloquage Jackson Spring Structure
 - **04/03/2021[3h]** Developpement CLI et React
 - **05/03/2021[4h]** Developpement CLI/React + Debug Sync
+- **07/03/2021[6h]** Developpement CLI/React Synchro et Association
+- **08/03/2021[2h]** Developpement CLI/React ASsociation et listening
