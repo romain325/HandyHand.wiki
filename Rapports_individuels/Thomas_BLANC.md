@@ -214,5 +214,43 @@ Choix du langage de la cli qui sera python.
 - **17/02/2020 || (2h00h)**
 
 Exploration du code du backend pour une implémentation CLI.
+Vue du code de la CLI avec romain.
+
+## *******Semaine 14*******
+
+- **22/02/2020 || (4h00h)**
+
+Démo avec le tuteur du projet et l'équipe.
+Revu des sprint de fin et des backlogs a réalisé pour la fin du projet.
+Listage de la documentation a réalisé sur la fin de période.
+
+- **25/02/2020 || (2h00h)**
+
+Réalisations d'un diagramme de cas d'utilisation pour la partie interface de l'application.
+
+- **27/02/2020 || (1h00h)**
+
+Reprise du cas d'utilisation pour ajouter de nouvelle fonctionnalité.
+
+## *******Semaine 15*******
+
+- **29/02/2020 || (4h00h)**
+
+Réunion avec l'équipe.
+Documentation sur comment réaliser un protocole expérimental.
+
+
+- **02/03/2020 || (2h00h)**
+
+Réalisation d'un protocole expérimental sur la reconnaissance des geste de notre logiciels.
+Deux expérience on été réalisé.
+
+## *******Semaine 16*******
+
+- **08/03/2020 || (4h00h)**
+
+
+
+
 
 ---
