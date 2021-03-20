@@ -105,3 +105,14 @@ Ayant des connaissances préalables en React et SpringBoot, je joue aussi un rô
 - **05/03/2021[4h]** Developpement CLI/React + Debug Sync
 - **07/03/2021[6h]** Developpement CLI/React Synchro et Association
 - **08/03/2021[2h]** Developpement CLI/React ASsociation et listening
+
+## Sprint 8 -- Semaine 14
+
+- **11/03/2021[3h]** Recherche de bugs et corrections visuels REACT
+- **12/03/2021[2h]** Ecriture de Docs et notes
+- **13/03/2021[2h]** Ajout du controle de retour activation REACT
+
+## Sprint 8 -- Semaine 15
+
+- **18/03/2021[1h]** Ecriture de docs et rapports
+- **20/03/2021[1h]** Ecriture de rapports
