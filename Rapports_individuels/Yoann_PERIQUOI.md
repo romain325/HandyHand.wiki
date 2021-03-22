@@ -124,6 +124,8 @@ Samedi 06/02 **(2h)** : Ajout des fonctions de l'association et dissociation de 
 
 Dimanche 07/02 **(3h)** : Débug des fonctions d'associations et ajout de fonctionnalités en fonction des demandes du front
 
+## Sprint Final
+
 Lundi 15/03 **(4h)** : Rédaction documents + rapport
 
 Jeudi 18/03 **(4h)** : Ecriture du rapport
