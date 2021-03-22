@@ -148,3 +148,19 @@ D'après la répartition des tâches, je vais principalement travaillé sur le n
 06/03/21 (1h) : Continuité écriture rapport : Partie Reconnaissance. Jusque là, si on ne compte pas la relecture, et toutes les modifications à apporter pour être en corrélation avec le reste du rapport, j'ai écrit toute la première partie de la reconnaissance, c'est à dire tout ce qu'on a fait avant les matrices / structures des mains. Ainsi, il me reste cette partie avec la normalisation, création de structures...
 
 06/03/21 (45min) : Écriture d'un script python permettant de calculer le ping de notre connexion en faisant un ping sur google.com
+
+16/03/21 (2h) : Continuité écriture rapport : Partie Reconnaissance
+
+17/03/21 (30m) : Continuité écriture rapport : Partie Reconnaissance
+
+18/03/21 (2h) : Continuité écriture rapport : Partie Reconnaissance
+
+20/03/21 (4h30) : Continuité écriture rapport : Partie Reconnaissance
+
+20/03/21 (4h) : Continuité du diagramme de classe, pour finaliser le package core.Gesture
+
+20/03/21 (4h) : Continuité du diagramme de classe, pour finaliser le package core
+
+21/03/21 (8h) : Continuité écriture rapport : Partie Reconnaissance
+
+22/03/21 : (3h) : Finalisation écriture rapport
